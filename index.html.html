@@ -1,0 +1,2169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Troop 2940 Parent Hub &amp; 2027 Cookie Central</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            trefoil: '#006643',
+            trefoilDark: '#004D32',
+            mint: '#00B451',
+            cream: '#FAF9F6',
+            gsGold: '#F5A623',
+            berry: '#B8296B',
+            berryLight: '#FDF2F7'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    section[id] {
+      scroll-margin-top: 84px;
+    }
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #printable-health-sheet,
+      #printable-health-sheet * {
+        visibility: visible;
+      }
+      #printable-health-sheet {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #ffffff;
+        color: #000000;
+        padding: 16px;
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-cream text-slate-800 font-sans antialiased selection:bg-mint/20 selection:text-trefoil">
+
+  <!-- STICKY TOP NAVIGATION BAR -->
+  <header class="bg-trefoil text-white shadow-md sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <!-- Custom SVG Daisy + Acorn Emblem (Granbery Community • Daisies + Brownies) -->
+        <div class="w-11 h-11 rounded-2xl bg-cream shadow-xs flex items-center justify-center border-2 border-gsGold/80 shrink-0">
+          <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 45C6 41 5 33 11 30C15 35 16 41 12 45Z" fill="#00B451"/>
+            <path d="M52 45C58 41 59 33 53 30C49 35 48 41 52 45Z" fill="#00B451"/>
+            <path d="M20 50C25 46 39 46 44 50C38 54 26 54 20 50Z" fill="#008B4D"/>
+            <g transform="translate(21, 32)">
+              <ellipse cx="0" cy="-9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="0" cy="9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="-9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="-6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(-45 -6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(-45 6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(45 6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="-6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(45 -6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <circle cx="0" cy="0" r="4.8" fill="#F5A623" stroke="#B45309" stroke-width="1.2"/>
+            </g>
+            <g transform="translate(43, 33)">
+              <path d="M-7.5 -2C-7.5 6 -3.5 11.5 0 13.5C3.5 11.5 7.5 6 7.5 -2H-7.5Z" fill="#E09F3E" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M0 -11V-14.5C0 -15.5 1.5 -16 2.5 -15.5" stroke="#5C3414" stroke-width="2" stroke-linecap="round"/>
+              <path d="M-9 -2C-9 -7.5 -5 -11 0 -11C5 -11 9 -7.5 9 -2C5 -1 1 -1 0 -1C-1 -1 -5 -1 -9 -2Z" fill="#8B4513" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M-5 -9.5L1 -2M-1 -10.5L5 -2.5M-7.5 -6L-3 -1.5M5 -9.5L-1 -2M1 -10.5L-5 -2.5M7.5 -6L3 -1.5" stroke="#5C3414" stroke-width="1" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-mint bg-white/10 px-2 py-0.5 rounded-full">
+            Granbery Community • Daisies + Brownies • GSMIDTN
+          </span>
+          <h1 class="font-display text-base sm:text-xl font-extrabold leading-tight tracking-tight">
+            Troop 2940 Parent Hub &amp; 2027 Cookie Central
+          </h1>
+        </div>
+      </div>
+
+      <!-- Smooth-Scroll Jump Tabs -->
+            <nav aria-label="Primary Page Sections" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar">
+        <a href="#cookie-season" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-mint hover:bg-emerald-500 text-white shadow-sm whitespace-nowrap transition">
+          Cookie Season
+        </a>
+        <a href="#paper-orders" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/15 hover:bg-white/25 text-white whitespace-nowrap transition">
+          Paper Orders
+        </a>
+        <a href="#family-status" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/15 hover:bg-white/25 text-white whitespace-nowrap transition">
+          Family Status
+        </a>
+        <a href="#troop-forms" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/15 hover:bg-white/25 text-white whitespace-nowrap transition">
+          Health Form &amp; Dues
+        </a>
+        <a href="#agenda-volunteers" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/15 hover:bg-white/25 text-white whitespace-nowrap transition">
+          Agenda &amp; Volunteers
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-10 sm:space-y-12">
+
+    <!-- ===================================================================== -->
+    <!-- WELCOME & TROOP LEADERSHIP OVERVIEW                                   -->
+    <!-- ===================================================================== -->
+    <section aria-labelledby="hub-heading">
+      <!-- Welcome / Troop Overview Banner -->
+      <div class="rounded-3xl bg-white border border-slate-200/90 shadow-sm p-5 sm:p-7 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+        <div class="flex items-start gap-4 max-w-2xl">
+          <div class="hidden sm:flex w-16 h-16 rounded-3xl bg-cream border-2 border-trefoil/20 items-center justify-center shrink-0 shadow-xs">
+            <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 45C6 41 5 33 11 30C15 35 16 41 12 45Z" fill="#00B451"/>
+              <path d="M52 45C58 41 59 33 53 30C49 35 48 41 52 45Z" fill="#00B451"/>
+              <path d="M20 50C25 46 39 46 44 50C38 54 26 54 20 50Z" fill="#008B4D"/>
+              <g transform="translate(21, 32)">
+                <ellipse cx="0" cy="-9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="0" cy="9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="-9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="-6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(-45 -6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(-45 6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(45 6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="-6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(45 -6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <circle cx="0" cy="0" r="4.8" fill="#F5A623" stroke="#B45309" stroke-width="1.2"/>
+              </g>
+              <g transform="translate(43, 33)">
+                <path d="M-7.5 -2C-7.5 6 -3.5 11.5 0 13.5C3.5 11.5 7.5 6 7.5 -2H-7.5Z" fill="#E09F3E" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M0 -11V-14.5C0 -15.5 1.5 -16 2.5 -15.5" stroke="#5C3414" stroke-width="2" stroke-linecap="round"/>
+                <path d="M-9 -2C-9 -7.5 -5 -11 0 -11C5 -11 9 -7.5 9 -2C5 -1 1 -1 0 -1C-1 -1 -5 -1 -9 -2Z" fill="#8B4513" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M-5 -9.5L1 -2M-1 -10.5L5 -2.5M-7.5 -6L-3 -1.5M5 -9.5L-1 -2M1 -10.5L-5 -2.5M7.5 -6L3 -1.5" stroke="#5C3414" stroke-width="1" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-trefoil bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+              <span>Granbery Community • Daisies + Brownies</span>
+            </div>
+            <h2 id="hub-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight">
+              Welcome to Troop 2940!
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Your single home base for annual Troop 2940 paperwork, dues, private family status checks, meeting agendas, volunteer sign-ups, and 2027 Cookie Season.
+            </p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-cream border border-slate-200 px-4 py-3.5 text-xs sm:text-sm space-y-1 shrink-0">
+          <div class="font-extrabold text-trefoil">Troop 2940 Leadership</div>
+          <div class="text-slate-700">Co-Leaders: <strong>Laurie Klein</strong> &amp; <strong>Ashley Ozier</strong> • Volunteer: <strong>Phoebe Owen</strong></div>
+          <div class="text-slate-500">11 Girl Scouts (7 Daisies, 4 Brownies) • Service Unit 50</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: 2027 COOKIE SEASON CENTRAL & PAPER ORDER INSTRUCTIONS    -->
+    <!-- ===================================================================== -->
+    <div id="cookie-season" class="space-y-8 sm:space-y-10">
+
+      <!-- 4A: ACTION REQUIRED BANNER, COOKIE GUIDES & KICKOFF COUNTDOWN -->
+      <section aria-labelledby="action-heading" class="rounded-3xl bg-white border-2 border-trefoil/15 shadow-lg overflow-hidden">
+        <!-- Top Gold / Trefoil Alert Strip -->
+        <div class="bg-gradient-to-r from-trefoil via-trefoil to-emerald-800 px-5 sm:px-8 py-6 text-white flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+          <div class="space-y-2 max-w-2xl">
+            <div class="inline-flex items-center gap-2 bg-gsGold text-slate-950 font-extrabold text-xs uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+              <span>2027 Cookie Season • Action Required</span>
+            </div>
+            <h2 id="action-heading" class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight">
+              Set Up Your Digital Cookie Website &amp; Caregiver Form
+            </h2>
+            <p class="text-emerald-50 text-sm sm:text-base leading-relaxed">
+              Cookie Season is underway! Log into <strong>Digital Cookie</strong> to activate your Girl Scout’s online storefront, set her box goal, and share her personal link or QR code—and make sure your annual <strong>Cookie Caregiver Permission Form</strong> is submitted.
+            </p>
+          </div>
+
+          <!-- Dual Primary CTAs: Digital Cookie Website Setup + Caregiver Form -->
+          <div class="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3 shrink-0">
+            <a
+              href="https://digitalcookie.girlscouts.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-gsGold hover:bg-amber-400 text-slate-950 font-extrabold text-sm sm:text-base px-6 py-3.5 rounded-2xl shadow-md hover:shadow-lg transform hover:-translate-y-0.5 transition text-center"
+            >
+              <span>Complete Digital Cookie Website Setup ↗</span>
+            </a>
+
+            <a
+              href="https://gsmidtn.jotform.com/262525301147954"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 text-white font-extrabold text-xs sm:text-sm px-5 py-3 rounded-2xl transition text-center"
+            >
+              <span>Sign Cookie Caregiver Form ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cookie Guides & Milestone Strip -->
+        <div class="p-5 sm:p-8 space-y-6">
+          <!-- Featured Call to Action: Complete Digital Cookie Website Setup -->
+          <div class="rounded-2xl bg-gradient-to-r from-emerald-50 via-mint/10 to-amber-50/60 border-2 border-mint p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 shadow-xs">
+            <div class="space-y-1.5 max-w-2xl">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-trefoil text-white px-2.5 py-0.5 rounded-full">
+                  Parent Action Item • Step 1
+                </span>
+                <span class="text-xs font-bold text-trefoil">Online Storefront &amp; QR Code</span>
+              </div>
+              <h3 class="font-display text-lg sm:text-xl font-extrabold text-slate-900">
+                Complete Your Girl Scout’s Digital Cookie Website Setup
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                Check your inbox (and spam folder) for your registration email from <strong>noreply@girlscouts.org</strong>, then log in to set her cookie box goal, customize her story, and publish her personal storefront link to share with family and friends!
+              </p>
+            </div>
+            <div class="flex flex-col sm:flex-row lg:flex-col items-stretch gap-2 shrink-0">
+              <span class="inline-flex items-center justify-center gap-1.5 bg-emerald-100/80 border border-trefoil/25 text-trefoil font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl text-center">
+                Use the button above to log in ↑
+              </span>
+              <a
+                href="https://www.youtube.com/@GirlScoutsMidTN/videos"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-1.5 bg-white hover:bg-emerald-50 border border-slate-300 text-trefoil font-bold text-xs px-4 py-2.5 rounded-xl transition text-center"
+              >
+                <span>Watch Setup Video Guide ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Paper Order Card & Payment Guide -->
+          <div id="paper-orders" class="scroll-mt-24 rounded-2xl bg-amber-50/70 border-2 border-gsGold/40 p-5 sm:p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-gsGold text-slate-950 px-2.5 py-0.5 rounded-full">
+                  Paper Order Cards
+                </span>
+                <span class="text-xs font-bold text-amber-950">How to Take Orders &amp; Collect Payment</span>
+              </div>
+              <span class="text-xs font-extrabold text-trefoil">Photo of Card Due: Week of Jan 25, 2027</span>
+            </div>
+
+            <div class="space-y-1">
+              <h3 class="font-display text-lg sm:text-xl font-extrabold text-slate-900">
+                How to Take Paper Form Cookie Orders (No Upfront Payment Needed!)
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                For paper order card sales, you do <strong>not</strong> need to collect payment upfront—write down the order now and collect cash, check, or Digital Cookie card payment when you hand-deliver the cookies after <strong>Cookie Count N’ Go (Feb 5–6, 2027)</strong>.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <!-- Column 1: Taking Paper Orders -->
+              <div class="rounded-2xl bg-white border border-amber-200/80 p-4 space-y-2">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-trefoil">
+                  Step 1 • Taking Orders (Now – Late Jan)
+                </div>
+                <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc pl-4">
+                  <li><strong>Record customer info:</strong> Write full name, phone/email, and delivery address on one row of the card.</li>
+                  <li><strong>Mark quantities &amp; total:</strong> Enter boxes per variety (<strong>$5</strong> for the 8 classics; <strong>$6</strong> for gluten-free <em>Toffee-tastic®</em>) and write the total due.</li>
+                  <li><strong>Keep separate from Digital Cookie:</strong> Only list offline orders on paper so online orders aren’t double-counted.</li>
+                  <li><strong>Submit card photo by Jan 25:</strong> Text or email a clear photo of your card to Troop 2940 leaders during the <strong>week of Jan 25</strong> for the initial order.</li>
+                </ul>
+              </div>
+
+              <!-- Column 2: Collecting Payment at Delivery -->
+              <div class="rounded-2xl bg-white border border-amber-200/80 p-4 space-y-2">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-berry">
+                  Step 2 • Collecting Payment (At Feb Delivery)
+                </div>
+                <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc pl-4">
+                  <li><strong>Pay upon delivery:</strong> Collect payment when delivering boxes in February (collect upfront only for donated <em>Cookie Share</em> boxes or family/coworkers who prefer to pay early—mark <strong>PAID</strong>).</li>
+                  <li><strong>Cash or Check:</strong> Keep cash in your troop money envelope; make checks payable to <strong>Girl Scout Troop 2940</strong> (never an individual parent).</li>
+                  <li><strong>Card / Venmo / PayPal at the door:</strong> Open the <strong>Digital Cookie Mobile App</strong> → <em>New Cookie Order → Give Now</em> to scan a card or show a Venmo/PayPal QR code.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Cookie Donation & Cookie Share (Gift of Caring) Education Card -->
+          <div id="cookie-share" class="scroll-mt-24 rounded-2xl bg-emerald-50/80 border-2 border-trefoil/25 p-5 sm:p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-trefoil text-white px-2.5 py-0.5 rounded-full">
+                  Give Back • No Boxes to Deliver
+                </span>
+                <span class="text-xs font-bold text-trefoil">Cookie Donations &amp; Cookie Share Guide</span>
+              </div>
+              <span class="text-xs font-extrabold text-berry">Collect Payment Upfront for Donations</span>
+            </div>
+
+            <div class="space-y-1">
+              <h3 class="font-display text-lg sm:text-xl font-extrabold text-slate-900">
+                How Cookie Donations &amp; Cookie Share Work
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                Customers who don’t want cookies for themselves can still support Troop 2940 by purchasing a <strong>Cookie Share / Donation box</strong>! Girl Scouts of Middle Tennessee delivers donated cookies to local community partners, military troops, food banks, or first responders—so families don’t have to store or deliver them.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+              <div class="rounded-2xl bg-white border border-emerald-200 p-4 space-y-1.5">
+                <div class="font-extrabold text-trefoil">1. Great Pitch for “No Thanks”</div>
+                <p class="text-slate-600 text-xs leading-relaxed">
+                  If someone is on a diet, has allergies, or lives far away, Girl Scouts can ask: <em>“Would you like to donate a box through Cookie Share instead?”</em>
+                </p>
+              </div>
+              <div class="rounded-2xl bg-white border border-emerald-200 p-4 space-y-1.5">
+                <div class="font-extrabold text-trefoil">2. Counts Just Like a Regular Box</div>
+                <p class="text-slate-600 text-xs leading-relaxed">
+                  Every donated box counts toward your Girl Scout’s personal goal, rewards, and Troop 2940 proceeds (<strong>$0.65/box base</strong>).
+                </p>
+              </div>
+              <div class="rounded-2xl bg-white border border-emerald-200 p-4 space-y-1.5">
+                <div class="font-extrabold text-berry">3. Payment &amp; Tracking</div>
+                <p class="text-slate-600 text-xs leading-relaxed">
+                  On <strong>Digital Cookie</strong>, customers select the Donation option directly at checkout. On <strong>paper order cards</strong>, collect payment upfront and mark <strong>PAID</strong> in the Cookie Share column.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cookie Entrepreneur Family Pin Requirements Card -->
+          <div class="rounded-2xl bg-cream border border-slate-200 p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="space-y-1.5 max-w-2xl">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-emerald-100 text-trefoil px-2.5 py-0.5 rounded-full">
+                  Optional At-Home Pin
+                </span>
+                <span class="text-xs font-semibold text-slate-500">Daisy &amp; Brownie 5-Step PDF</span>
+              </div>
+              <h3 class="font-display text-base sm:text-lg font-extrabold text-slate-900">
+                Cookie Entrepreneur Family Pin Requirements
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Complete the 5 grade-level steps together at home by <strong>March 10, 2027</strong>, then email a photo or signed copy to
+                <a href="mailto:girlscoutstroop2940@gmail.com?subject=Troop%202940%20Cookie%20Entrepreneur%20Family%20Pin%20Completed" class="font-bold text-trefoil underline underline-offset-2 hover:text-trefoilDark">girlscoutstroop2940@gmail.com</a>
+                so we can order her pin!
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+              <a
+                href="https://drive.google.com/file/d/1A9sUolFZZgCL_UmEK-hDDgAcX0-zljap/view?usp=drivesdk"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 bg-trefoil hover:bg-trefoilDark text-white font-extrabold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-xs transition text-center"
+              >
+                <span>Open Cookie Entrepreneur Family Pin Requirements (PDF) ↗</span>
+              </a>
+              <button
+                type="button"
+                data-resource="pin"
+                class="resource-modal-btn inline-flex items-center justify-center gap-1.5 bg-white hover:bg-emerald-50 border border-slate-300 hover:border-trefoil text-trefoil font-bold text-xs px-4 py-3 rounded-xl transition"
+              >
+                <span>View 5-Step Summary</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Cookie Season Milestone Strip -->
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">
+                2027 Cookie Season Milestones &amp; Direct Portals
+              </h3>
+              <span class="text-xs font-semibold text-trefoil">Mascot: Lop-Eared Bunny 🐰</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+              <div class="rounded-2xl bg-emerald-50/80 border border-emerald-200 p-3.5 flex flex-col justify-between gap-2">
+                <div>
+                  <div class="text-xs font-extrabold text-trefoil">Dec 5 – Dec 14</div>
+                  <div class="font-bold text-sm text-slate-900 mt-0.5">Digital Cookie Setup</div>
+                  <p class="text-xs text-slate-600 mt-1">Activate your Girl Scout’s online storefront and customize her goal page.</p>
+                </div>
+                <span class="text-xs font-semibold text-trefoil">
+                  Link in banner above ↑
+                </span>
+              </div>
+              <div class="rounded-2xl bg-rose-50/80 border border-rose-200 p-3.5 flex flex-col justify-between gap-2">
+                <div>
+                  <div class="text-xs font-extrabold text-berry">On-Demand Video Guide</div>
+                  <div class="font-bold text-sm text-slate-900 mt-0.5">Digital Cookie App &amp; Setup Walkthrough on GSMIDTN YouTube</div>
+                  <p class="text-xs text-slate-600 mt-1">Watch GSMIDTN’s step-by-step video tutorial for caregivers navigating the Digital Cookie app and storefront.</p>
+                </div>
+                <a
+                  href="https://www.youtube.com/@GirlScoutsMidTN/videos"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-xs font-extrabold text-berry underline underline-offset-2 hover:text-pink-900"
+                >
+                  Watch GSMIDTN Digital Cookie Video Tutorial ↗
+                </a>
+              </div>
+              <div class="rounded-2xl bg-mint/10 border-2 border-mint p-3.5 flex flex-col justify-between gap-2">
+                <div>
+                  <div class="text-xs font-extrabold text-trefoil">Tue, Dec 15 • 5:30–6:30pm</div>
+                  <div class="font-bold text-sm text-slate-900 mt-0.5">Cookie Kickoff &amp; Launch</div>
+                  <p class="text-xs text-slate-700 mt-1">Sales open! Paper order cards &amp; money envelopes distributed at kickoff.</p>
+                </div>
+                <a
+                  href="https://gsmidtn.jotform.com/262525301147954"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-xs font-extrabold text-trefoil underline underline-offset-2 hover:text-trefoilDark"
+                >
+                  Submit Caregiver Form ↗
+                </a>
+              </div>
+              <div class="rounded-2xl bg-slate-50 border border-slate-200 p-3.5 flex flex-col justify-between gap-2">
+                <div>
+                  <div class="text-xs font-extrabold text-trefoil">Feb 5 – Feb 6, 2027</div>
+                  <div class="font-bold text-sm text-slate-900 mt-0.5">Cookie Count N’ Go</div>
+                  <p class="text-xs text-slate-600 mt-1">Initial troop cookie order arrives for local porch pickup &amp; delivery.</p>
+                </div>
+                <span class="text-xs font-semibold text-trefoil">
+                  Track via Digital Cookie ↑
+                </span>
+              </div>
+              <div class="rounded-2xl bg-berryLight/60 border border-berry/20 p-3.5 flex flex-col justify-between gap-2">
+                <div>
+                  <div class="text-xs font-extrabold text-berry">Feb 7 – Mar 8, 2027</div>
+                  <div class="font-bold text-sm text-slate-900 mt-0.5">Cookie Booth Season</div>
+                  <p class="text-xs text-slate-600 mt-1">Short, family-friendly weekend booth shifts around Middle Tennessee.</p>
+                </div>
+                <a
+                  href="https://signup.com/mobileweb/2.0/vspot.html?activitykey=03582398038#choose_event_page"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-xs font-extrabold text-berry underline underline-offset-2 hover:text-pink-900"
+                >
+                  Troop SignUp.com Portal ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4B: INTERACTIVE 2027 COOKIE LINEUP, FLAVOR PROFILES & PRICING EXPLORER -->
+      <section id="cookie-explorer" aria-labelledby="explorer-heading" class="space-y-5">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-mint">
+              2027 Little Brownie Bakers® + GSUSA Direct-Ship
+            </span>
+            <h2 id="explorer-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight mt-0.5">
+              2027 Cookie Lineup, Flavor Profiles &amp; Pricing
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 mt-1">
+              Tap any cookie card to reveal a kid-friendly <strong>Flavor Pairing &amp; Customer Pitch Tip</strong> for Daisies &amp; Brownies!
+            </p>
+          </div>
+
+          <div class="relative w-full md:w-64">
+            <input
+              id="cookie-search"
+              type="text"
+              placeholder="Search flavor, ingredient..."
+              aria-label="Search cookies by flavor or ingredient"
+              class="w-full pl-9 pr-4 py-2.5 rounded-2xl bg-white border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-mint focus:border-mint shadow-sm"
+            />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
+            </svg>
+          </div>
+        </div>
+
+        <div id="filter-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Filter cookie varieties">
+          <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-trefoil text-white shadow-sm whitespace-nowrap transition">
+            All Varieties (11)
+          </button>
+          <button data-filter="classic6" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-trefoil whitespace-nowrap transition">
+            $5 Classics (8)
+          </button>
+          <button data-filter="specialty7" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-trefoil whitespace-nowrap transition">
+            $6 Specialty &amp; GF (2)
+          </button>
+          <button data-filter="peanutFree" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-trefoil whitespace-nowrap transition">
+            Peanut-Free
+          </button>
+          <button data-filter="vegan" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-trefoil whitespace-nowrap transition">
+            Vegan
+          </button>
+        </div>
+
+        <div id="cookie-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Populated dynamically by JavaScript -->
+        </div>
+
+        <div id="empty-state" class="hidden rounded-3xl bg-white border border-slate-200 p-8 text-center">
+          <p class="font-bold text-slate-700">No cookies matched your filter or search.</p>
+          <button id="reset-filters-btn" class="mt-3 px-4 py-2 rounded-xl bg-trefoil text-white text-sm font-bold hover:bg-trefoilDark transition">
+            Show All 11 Varieties
+          </button>
+        </div>
+
+        <!-- 2026–27 ALLERGEN & NUTRITION GUIDE (Placed immediately after Cookie Lineup) -->
+        <div class="rounded-3xl bg-white border border-slate-200/90 shadow-sm p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1 max-w-2xl">
+            <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-cyan-50 text-cyan-900 px-2.5 py-0.5 rounded-full">
+              Dietary &amp; Ingredient Reference
+            </span>
+            <h3 class="font-display text-lg font-extrabold text-slate-900">
+              2026–27 Allergen &amp; Nutrition Guide
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Full Little Brownie Bakers® and GSUSA Direct-Ship nutrition facts, vegan options (Thin Mints®, Sparkables™), Certified Gluten-Free Toffee-tastic®, and Top-9 Allergen-Free details to share with customers.
+            </p>
+          </div>
+          <a
+            href="https://drive.google.com/file/d/1zS-sTK2AtNQr3mhyH_GCXGYcwOrx5R7A/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 bg-trefoil hover:bg-trefoilDark text-white font-extrabold text-xs sm:text-sm px-5 py-3.5 rounded-2xl shadow-sm transition shrink-0 text-center"
+          >
+            <span>Open Allergen &amp; Nutrition Guide (PDF) ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4C: CUSTOMER SALES & TROOP PROCEEDS CALCULATOR -->
+      <section id="box-calculator" aria-labelledby="calc-heading" class="rounded-3xl bg-white border border-slate-200/90 shadow-lg p-5 sm:p-8 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div class="max-w-2xl">
+            <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-berry">
+              Customer Order &amp; Booth Sales Helper
+            </span>
+            <h2 id="calc-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight mt-0.5">
+              Cookie Order &amp; Troop Proceeds Calculator
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 mt-1">
+              Enter the boxes a customer is ordering to calculate the exact <strong>Total Due from Customer</strong> and how much goes directly to <strong>Troop 2940</strong> ($0.65/box base council rate).
+            </p>
+          </div>
+          <button
+            type="button"
+            id="calc-reset-btn"
+            class="self-start sm:self-end text-xs font-extrabold px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition"
+          >
+            Reset Order
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Left: Classic ($6) & Specialty ($7) Box Counters -->
+          <div class="lg:col-span-7 space-y-4">
+            <!-- Row 1: $5 Classic Varieties -->
+            <div class="rounded-2xl bg-cream border border-slate-200 p-4 sm:p-5 space-y-3">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-display font-extrabold text-base sm:text-lg text-slate-900">$5 Classic Varieties</span>
+                    <span class="text-xs font-extrabold bg-trefoil text-white px-2.5 py-0.5 rounded-full">$5 / box</span>
+                  </div>
+                  <p class="text-xs text-slate-600 mt-1">
+                    Thin Mints®, Samoas®, Tagalongs®, Do-si-dos®, Trefoils®, Lemon-Ups®, Adventurefuls®, Exploremores™
+                  </p>
+                </div>
+
+                <div class="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    id="classic-dec-btn"
+                    aria-label="Decrease $5 classic boxes"
+                    class="w-11 h-11 rounded-xl bg-white border border-slate-300 hover:border-trefoil text-lg font-extrabold text-slate-700 active:scale-95 transition"
+                  >
+                    −
+                  </button>
+                  <label for="classicBoxesInput" class="sr-only">Number of $5 classic boxes</label>
+                  <input
+                    id="classicBoxesInput"
+                    type="number"
+                    min="0"
+                    max="999"
+                    value="2"
+                    class="w-16 py-2 rounded-xl bg-white border-2 border-trefoil/35 focus:border-trefoil focus:outline-none font-display text-xl font-extrabold text-center text-trefoil"
+                  />
+                  <button
+                    type="button"
+                    id="classic-inc-btn"
+                    aria-label="Increase $5 classic boxes"
+                    class="w-11 h-11 rounded-xl bg-trefoil hover:bg-trefoilDark text-lg font-extrabold text-white shadow-xs active:scale-95 transition"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+
+              <!-- Quick-Add Buttons for $5 Classics -->
+              <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200/80">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mr-1">Quick Add:</span>
+                <button type="button" data-add-tier="classic" data-add-qty="1" class="quick-add-btn text-xs font-extrabold px-3 py-1.5 rounded-lg bg-white hover:bg-emerald-50 border border-slate-200 hover:border-trefoil text-trefoil transition">+1 Box</button>
+                <button type="button" data-add-tier="classic" data-add-qty="2" class="quick-add-btn text-xs font-extrabold px-3 py-1.5 rounded-lg bg-white hover:bg-emerald-50 border border-slate-200 hover:border-trefoil text-trefoil transition">+2 Boxes</button>
+                <button type="button" data-add-tier="classic" data-add-qty="5" class="quick-add-btn text-xs font-extrabold px-3 py-1.5 rounded-lg bg-white hover:bg-emerald-50 border border-slate-200 hover:border-trefoil text-trefoil transition">+5 Boxes</button>
+              </div>
+            </div>
+
+            <!-- Row 2: $7 Specialty & Gluten-Free Varieties -->
+            <div class="rounded-2xl bg-cream border border-slate-200 p-4 sm:p-5 space-y-3">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-display font-extrabold text-base sm:text-lg text-slate-900">$6 Specialty &amp; Gluten-Free</span>
+                    <span class="text-xs font-extrabold bg-gsGold text-slate-950 px-2.5 py-0.5 rounded-full">$6 / box</span>
+                  </div>
+                  <p class="text-xs text-slate-600 mt-1">
+                    Toffee-tastic® (Certified Gluten-Free) &amp; Girl Scout Sparkables™ (Online Direct-Ship)
+                  </p>
+                </div>
+
+                <div class="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    id="specialty-dec-btn"
+                    aria-label="Decrease $6 specialty boxes"
+                    class="w-11 h-11 rounded-xl bg-white border border-slate-300 hover:border-trefoil text-lg font-extrabold text-slate-700 active:scale-95 transition"
+                  >
+                    −
+                  </button>
+                  <label for="specialtyBoxesInput" class="sr-only">Number of $6 specialty boxes</label>
+                  <input
+                    id="specialtyBoxesInput"
+                    type="number"
+                    min="0"
+                    max="999"
+                    value="0"
+                    class="w-16 py-2 rounded-xl bg-white border-2 border-trefoil/35 focus:border-trefoil focus:outline-none font-display text-xl font-extrabold text-center text-trefoil"
+                  />
+                  <button
+                    type="button"
+                    id="specialty-inc-btn"
+                    aria-label="Increase $6 specialty boxes"
+                    class="w-11 h-11 rounded-xl bg-trefoil hover:bg-trefoilDark text-lg font-extrabold text-white shadow-xs active:scale-95 transition"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+
+              <!-- Quick-Add Buttons for $6 Specialty -->
+              <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200/80">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mr-1">Quick Add:</span>
+                <button type="button" data-add-tier="specialty" data-add-qty="1" class="quick-add-btn text-xs font-extrabold px-3 py-1.5 rounded-lg bg-white hover:bg-amber-50 border border-slate-200 hover:border-gsGold text-amber-900 transition">+1 Box</button>
+                <button type="button" data-add-tier="specialty" data-add-qty="2" class="quick-add-btn text-xs font-extrabold px-3 py-1.5 rounded-lg bg-white hover:bg-amber-50 border border-slate-200 hover:border-gsGold text-amber-900 transition">+2 Boxes</button>
+                <button type="button" data-add-tier="specialty" data-add-qty="5" class="quick-add-btn text-xs font-extrabold px-3 py-1.5 rounded-lg bg-white hover:bg-amber-50 border border-slate-200 hover:border-gsGold text-amber-900 transition">+5 Boxes</button>
+              </div>
+            </div>
+
+            <!-- Row 3: $9 Patch Pals Dog Treats -->
+            <div class="rounded-2xl bg-cream border border-slate-200 p-4 sm:p-5 space-y-3">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-display font-extrabold text-base sm:text-lg text-slate-900">Patch Pals™ (Dog Treats)</span>
+                    <span class="text-xs font-extrabold bg-berry text-white px-2.5 py-0.5 rounded-full">$9 / box</span>
+                  </div>
+                  <p class="text-xs text-slate-600 mt-1">
+                    Online Direct-Ship Only • Soft-baked blueberry muffin treats made with BARK for pups
+                  </p>
+                </div>
+
+                <div class="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    id="patchpals-dec-btn"
+                    aria-label="Decrease $9 Patch Pals dog treat boxes"
+                    class="w-11 h-11 rounded-xl bg-white border border-slate-300 hover:border-trefoil text-lg font-extrabold text-slate-700 active:scale-95 transition"
+                  >
+                    −
+                  </button>
+                  <label for="patchPalsBoxesInput" class="sr-only">Number of $9 Patch Pals dog treat boxes</label>
+                  <input
+                    id="patchPalsBoxesInput"
+                    type="number"
+                    min="0"
+                    max="999"
+                    value="0"
+                    class="w-16 py-2 rounded-xl bg-white border-2 border-trefoil/35 focus:border-trefoil focus:outline-none font-display text-xl font-extrabold text-center text-trefoil"
+                  />
+                  <button
+                    type="button"
+                    id="patchpals-inc-btn"
+                    aria-label="Increase $9 Patch Pals dog treat boxes"
+                    class="w-11 h-11 rounded-xl bg-trefoil hover:bg-trefoilDark text-lg font-extrabold text-white shadow-xs active:scale-95 transition"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+
+              <!-- Quick-Add Buttons for $9 Patch Pals -->
+              <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200/80">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mr-1">Quick Add:</span>
+                <button type="button" data-add-tier="patchpals" data-add-qty="1" class="quick-add-btn text-xs font-extrabold px-3 py-1.5 rounded-lg bg-white hover:bg-berryLight border border-slate-200 hover:border-berry text-berry transition">+1 Box</button>
+                <button type="button" data-add-tier="patchpals" data-add-qty="2" class="quick-add-btn text-xs font-extrabold px-3 py-1.5 rounded-lg bg-white hover:bg-berryLight border border-slate-200 hover:border-berry text-berry transition">+2 Boxes</button>
+                <button type="button" data-add-tier="patchpals" data-add-qty="5" class="quick-add-btn text-xs font-extrabold px-3 py-1.5 rounded-lg bg-white hover:bg-berryLight border border-slate-200 hover:border-berry text-berry transition">+5 Boxes</button>
+              </div>
+            </div>
+
+            <!-- Lightweight Optional Cash Change Helper -->
+            <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="text-xs font-extrabold uppercase tracking-wider text-slate-700">
+                  Cash Change Helper <span class="font-normal text-slate-500">(Optional)</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">
+                  Tap a bill or enter cash received to see change due back.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button type="button" data-cash="10" class="cash-bill-btn text-xs font-extrabold px-3 py-2 rounded-xl bg-white hover:bg-emerald-50 border border-slate-300 hover:border-trefoil text-slate-800 transition">$10</button>
+                <button type="button" data-cash="20" class="cash-bill-btn text-xs font-extrabold px-3 py-2 rounded-xl bg-white hover:bg-emerald-50 border border-slate-300 hover:border-trefoil text-slate-800 transition">$20</button>
+                <button type="button" data-cash="50" class="cash-bill-btn text-xs font-extrabold px-3 py-2 rounded-xl bg-white hover:bg-emerald-50 border border-slate-300 hover:border-trefoil text-slate-800 transition">$50</button>
+                <label for="cashGivenInput" class="sr-only">Cash given by customer</label>
+                <div class="relative">
+                  <span class="text-xs font-bold text-slate-400 absolute left-2.5 top-2.5">$</span>
+                  <input
+                    id="cashGivenInput"
+                    type="number"
+                    min="0"
+                    step="1"
+                    placeholder="Other"
+                    class="w-20 pl-5 pr-2 py-2 rounded-xl bg-white border border-slate-300 focus:border-trefoil focus:outline-none text-xs font-extrabold text-slate-900"
+                  />
+                </div>
+                <button type="button" id="clear-cash-btn" class="hidden text-xs font-bold px-2.5 py-2 rounded-xl text-slate-500 hover:text-slate-800 transition" aria-label="Clear cash given">
+                  ✕
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Two Primary Results Side-by-Side + Change Due -->
+          <div class="lg:col-span-5 rounded-3xl bg-gradient-to-br from-trefoil to-emerald-900 text-white p-6 shadow-md space-y-5">
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-white/15">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-200">
+                Order Summary
+              </span>
+              <span id="order-box-summary" class="text-xs font-bold bg-white/15 text-white px-3 py-1 rounded-full">
+                2 boxes total (2 × $5)
+              </span>
+            </div>
+
+            <!-- Two Primary Results Side-by-Side -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <!-- Result 1: Total Due from Customer -->
+              <div class="rounded-2xl bg-white/12 border-2 border-gsGold/80 p-4 flex flex-col justify-between">
+                <div class="text-[11px] uppercase tracking-wider text-emerald-100 font-extrabold">
+                  Total Due from Customer
+                </div>
+                <div id="customer-total-due" class="font-display text-3xl sm:text-4xl font-extrabold text-gsGold mt-2">
+                  $10.00
+                </div>
+                <div id="customer-box-breakdown" class="text-[11px] text-emerald-100 mt-1.5">
+                  2 classic boxes ($10)
+                </div>
+              </div>
+
+              <!-- Result 2: Troop 2940 Proceeds Earned ($0.65/box base) -->
+              <div class="rounded-2xl bg-mint/20 border-2 border-mint p-4 flex flex-col justify-between">
+                <div class="text-[11px] uppercase tracking-wider text-emerald-100 font-extrabold">
+                  Troop 2940 Proceeds Earned
+                </div>
+                <div id="troop-proceeds-earned" class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">
+                  $1.30
+                </div>
+                <div class="text-[11px] text-emerald-100 mt-1.5">
+                  $0.65/box base (more at higher tiers)
+                </div>
+              </div>
+            </div>
+
+            <!-- Conditional Cash Change Due Box -->
+            <div id="change-due-card" class="hidden rounded-2xl bg-trefoilDark/85 border border-white/20 p-4 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-200">
+                  Change Due to Customer
+                </div>
+                <div id="cash-given-note" class="text-xs text-emerald-100 mt-0.5">
+                  Cash received: $20.00
+                </div>
+              </div>
+              <div id="change-due-amount" class="font-display text-2xl sm:text-3xl font-extrabold text-gsGold shrink-0">
+                $8.00
+              </div>
+            </div>
+
+            <p class="text-[11px] text-emerald-200/90 leading-relaxed">
+              GSMIDTN’s base troop proceeds rate is <strong>$0.65/box</strong> (with extra proceeds available at higher per-girl sales levels and optional rewards opt-out). Confirm exact 2027 package prices on your Digital Cookie storefront.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: PRIVATE 4-DIGIT FAMILY STATUS CHECKER                      -->
+    <!-- ===================================================================== -->
+    <section id="family-status" aria-labelledby="status-heading" class="rounded-3xl bg-white border-2 border-trefoil/15 shadow-lg p-5 sm:p-8 space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div class="space-y-1 max-w-2xl">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-mint">
+            Privacy-Safe Paperwork &amp; Dues Tracker
+          </span>
+          <h2 id="status-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight">
+            Troop Progress &amp; Private Family Status Checker
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            View overall Troop 2940 completion below, or enter your private <strong>4-digit Family PIN</strong> (the last 4 digits of your primary caregiver’s cell phone number) to check only your Girl Scout’s <strong>3 currently active items</strong>.
+          </p>
+        </div>
+
+        <div class="text-xs text-slate-500 bg-cream border border-slate-200 rounded-2xl px-3.5 py-2.5 shrink-0">
+          🔒 <strong>Privacy Protected:</strong> No full names, phone numbers, emails, or balances are displayed.
+        </div>
+      </div>
+
+      <!-- Overall Troop Progress Bars (3 Active Actionable Items) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Progress 1: Troop Dues -->
+        <div class="rounded-2xl bg-cream border border-slate-200 p-4 space-y-2">
+          <div class="flex items-center justify-between text-xs sm:text-sm">
+            <span class="font-bold text-slate-800">Troop Dues ($45)</span>
+            <span id="prog-dues-label" class="font-extrabold text-trefoil">9 of 11 <span class="font-normal text-slate-500">paid</span></span>
+          </div>
+          <div id="prog-dues-aria" class="w-full h-3 rounded-full bg-slate-200 overflow-hidden flex" role="progressbar" aria-valuenow="9" aria-valuemin="0" aria-valuemax="11" aria-label="9 of 11 Troop Dues Paid">
+            <div id="prog-dues-bar" class="bg-trefoil h-full rounded-full transition-all duration-300" style="width: 81.8%;"></div>
+          </div>
+          <p id="prog-dues-sub" class="text-[11px] text-slate-500">82% complete • 2 remaining</p>
+        </div>
+
+        <!-- Progress 2: Activity & Health History Forms -->
+        <div class="rounded-2xl bg-cream border border-slate-200 p-4 space-y-2">
+          <div class="flex items-center justify-between text-xs sm:text-sm">
+            <span class="font-bold text-slate-800">Activity &amp; Health Form</span>
+            <span id="prog-perm-label" class="font-extrabold text-trefoil">8 of 11 <span class="font-normal text-slate-500">on file</span></span>
+          </div>
+          <div id="prog-perm-aria" class="w-full h-3 rounded-full bg-slate-200 overflow-hidden" role="progressbar" aria-valuenow="8" aria-valuemin="0" aria-valuemax="11" aria-label="8 of 11 Activity and Health Forms on file">
+            <div id="prog-perm-bar" class="bg-mint h-full rounded-full transition-all duration-300" style="width: 72.7%;"></div>
+          </div>
+          <p id="prog-perm-sub" class="text-[11px] text-slate-500">73% on file • Required for outings &amp; cookie booths</p>
+        </div>
+
+        <!-- Progress 3: 2027 Cookie Caregiver Forms -->
+        <div class="rounded-2xl bg-cream border border-slate-200 p-4 space-y-2">
+          <div class="flex items-center justify-between text-xs sm:text-sm">
+            <span class="font-bold text-slate-800">2027 Cookie Caregiver Form</span>
+            <span id="prog-cookie-label" class="font-extrabold text-berry">9 of 11 <span class="font-normal text-slate-500">submitted</span></span>
+          </div>
+          <div id="prog-cookie-aria" class="w-full h-3 rounded-full bg-slate-200 overflow-hidden" role="progressbar" aria-valuenow="9" aria-valuemin="0" aria-valuemax="11" aria-label="9 of 11 2027 Cookie Caregiver Forms submitted">
+            <div id="prog-cookie-bar" class="bg-gsGold h-full rounded-full transition-all duration-300" style="width: 81.8%;"></div>
+          </div>
+          <p id="prog-cookie-sub" class="text-[11px] text-slate-500">82% submitted • 2 remaining</p>
+        </div>
+      </div>
+
+      <!-- Interactive "Check My Family Status" Card -->
+      <div class="rounded-3xl bg-gradient-to-br from-emerald-50/90 via-cream to-white border-2 border-trefoil/20 p-5 sm:p-7">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <!-- Left Input Form -->
+          <div class="lg:col-span-5 space-y-3.5">
+            <div>
+              <h3 class="font-display text-lg sm:text-xl font-extrabold text-trefoil">
+                Check My Family Status
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                Enter the <strong>last 4 digits</strong> of your primary caregiver’s mobile number:
+              </p>
+            </div>
+
+            <form id="pin-lookup-form" class="flex items-stretch gap-2.5" novalidate>
+              <label for="pinInput" class="sr-only">Enter last 4 digits of your mobile number</label>
+              <input
+                id="pinInput"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="4"
+                placeholder="Last 4 digits"
+                autocomplete="off"
+                class="w-36 sm:w-40 px-4 py-3 rounded-2xl bg-white border-2 border-slate-300 focus:border-trefoil focus:outline-none font-display text-lg font-extrabold tracking-widest text-center text-slate-900 shadow-xs"
+              />
+              <button
+                id="checkPinBtn"
+                type="submit"
+                class="flex-1 sm:flex-initial px-6 py-3 rounded-2xl bg-trefoil hover:bg-trefoilDark text-white font-extrabold text-sm shadow-sm transition active:scale-95"
+              >
+                Check My Status
+              </button>
+            </form>
+          </div>
+
+          <!-- Right Status Result Display -->
+          <div class="lg:col-span-7">
+            <!-- Initial Placeholder State -->
+            <div id="pin-placeholder" class="rounded-2xl bg-white/80 border border-dashed border-slate-300 p-6 text-center space-y-1.5">
+              <div class="text-sm font-bold text-slate-700">Your Active Family Action Items Will Appear Here</div>
+              <p class="text-xs text-slate-500 max-w-md mx-auto">
+                Enter the last 4 digits of your primary caregiver’s mobile number on the left to view your current status for <strong>Troop Dues ($45)</strong>, <strong>Activity Permission &amp; Health History Form</strong>, and <strong>2027 Cookie Caregiver Form</strong>.
+              </p>
+            </div>
+
+            <!-- Error State -->
+            <div id="pin-error" class="hidden rounded-2xl bg-amber-50 border border-amber-300 p-5 text-sm text-amber-950 space-y-1">
+              <div class="font-extrabold">PIN Not Recognized</div>
+              <p class="text-xs sm:text-sm text-amber-900">
+                Please enter a 4-digit PIN matching the last 4 digits of your primary caregiver’s mobile number on our troop roster (or message Laurie &amp; Ashley in GroupMe if your number recently changed).
+              </p>
+            </div>
+
+            <!-- Active Family Status Result Card (3 Active Actionable Items Only) -->
+            <div id="pinResult" class="hidden rounded-2xl bg-white border-2 border-trefoil/30 shadow-md p-5 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                <div>
+                  <span id="result-level-badge" class="text-[11px] font-extrabold uppercase tracking-wider text-mint">Active Action Items • Troop 2940</span>
+                  <h4 id="result-scout-name" class="font-display text-xl font-extrabold text-slate-900">
+                    Girl Scout: June N.
+                  </h4>
+                </div>
+                <button type="button" id="clear-pin-btn" class="text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 transition">
+                  Hide / Clear
+                </button>
+              </div>
+
+              <div class="space-y-2.5">
+                <!-- Row 1: Troop Dues ($45) -->
+                <div class="rounded-xl bg-cream border border-slate-200/80 p-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-900">1. Troop Dues ($45)</div>
+                    <div id="result-dues-note" class="text-xs text-slate-500 mt-0.5">Annual 2026–2027 troop activity &amp; badge fund</div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span id="result-dues-badge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil">
+                      Paid
+                    </span>
+                    <a
+                      id="result-dues-cta"
+                      href="https://troop-2940-26-27-dues.cheddarup.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="hidden text-xs font-extrabold px-3 py-1.5 rounded-xl bg-trefoil hover:bg-trefoilDark text-white transition"
+                    >
+                      Pay via Cheddar Up
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Row 2: Activity Permission & Health History Form -->
+                <div class="rounded-xl bg-cream border border-slate-200/80 p-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div class="max-w-md">
+                    <div class="text-xs sm:text-sm font-bold text-slate-900">2. Activity Permission &amp; Health History Form</div>
+                    <div id="result-perm-note" class="text-xs text-slate-500 mt-0.5">Required for meetings, outings &amp; cookie booths</div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span id="result-perm-badge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil">
+                      On File
+                    </span>
+                    <a
+                      id="result-perm-pdf-cta"
+                      href="./GSMIDTN_Health-History-Form.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="hidden text-xs font-extrabold px-3 py-1.5 rounded-xl bg-trefoil hover:bg-trefoilDark text-white transition"
+                    >
+                      Open PDF ↗
+                    </a>
+                    <a
+                      id="result-perm-email-cta"
+                      href="mailto:girlscouts2940@gmail.com?subject=Troop%202940%20Health%20History%20%26%20Permission%20Form"
+                      class="hidden text-xs font-extrabold px-3 py-1.5 rounded-xl bg-white hover:bg-emerald-50 border border-trefoil/30 text-trefoil transition"
+                    >
+                      Email Form
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Row 3: 2027 Cookie Caregiver Form -->
+                <div class="rounded-xl bg-cream border border-slate-200/80 p-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-900">3. 2027 Cookie Caregiver Form</div>
+                    <div id="result-cookie-note" class="text-xs text-slate-500 mt-0.5">Required before taking paper or Digital Cookie orders</div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span id="result-cookie-badge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil">
+                      Submitted
+                    </span>
+                    <a
+                      id="result-cookie-cta"
+                      href="https://gsmidtn.jotform.com/262525301147954"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="hidden text-xs font-extrabold px-3 py-1.5 rounded-xl bg-gsGold hover:bg-amber-400 text-slate-950 transition"
+                    >
+                      Sign Form Now ↗
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ANNUAL TROOP FORMS & DUES (HEALTH HISTORY PDF & CHEDDAR UP)           -->
+    <!-- ===================================================================== -->
+    <section id="troop-forms" aria-label="Annual Troop Forms and Dues" class="space-y-4">
+      <div class="space-y-1">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-mint">
+          Annual Troop Paperwork &amp; Dues
+        </span>
+        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight">
+          Health History Form &amp; 2026–2027 Troop Dues
+        </h2>
+      </div>
+      <!-- ONLY TWO TOP ESSENTIAL CARDS: Health History Form & Troop Dues ($45) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        <!-- Card 1: Health History & Activity Permission Form -->
+        <div class="rounded-3xl bg-white border-2 border-slate-200/90 hover:border-trefoil/40 shadow-sm p-5 sm:p-6 flex flex-col justify-between gap-4 transition">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-trefoil bg-emerald-50 px-3 py-1 rounded-full">
+                Annual Troop Form
+              </span>
+              <span class="text-xs font-semibold text-mint">Download, Sign &amp; Email</span>
+            </div>
+            <h3 class="font-display text-xl font-extrabold text-slate-900">
+              Health History &amp; Permission Form
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Required each troop year for troop meetings, outings, and cookie booths. Open the official 2-page <strong>GSMIDTN Health History &amp; Permission Form PDF</strong>, fill it out and sign on your device (or print &amp; snap a clear photo/scan), and email it to our troop inbox:
+            </p>
+            <div class="text-xs text-slate-700 space-y-1 bg-cream border border-slate-200/80 rounded-2xl p-3">
+              <div class="font-bold text-trefoil">Quick 2-Step Submission:</div>
+              <div>1. Open &amp; complete the official 2-page GSMIDTN Health History PDF</div>
+              <div>2. Tap <strong>Email Form to Troop 2940</strong> to send to <strong>girlscouts2940@gmail.com</strong></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 pt-1">
+            <a
+              href="./GSMIDTN_Health-History-Form.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 inline-flex items-center justify-center gap-2 bg-trefoil hover:bg-trefoilDark text-white font-extrabold text-sm px-5 py-3.5 rounded-2xl shadow-sm transition text-center"
+            >
+              <span>Open Health History PDF ↗</span>
+            </a>
+            <a
+              href="mailto:girlscouts2940@gmail.com?subject=Troop%202940%20Health%20History%20%26%20Permission%20Form&body=Hi%20Troop%202940%20Leaders%2C%0A%0AAttached%20is%20my%20Girl%20Scout%27s%20completed%20GSMIDTN%20Health%20History%20%26%20Permission%20Form."
+              class="flex-1 inline-flex items-center justify-center gap-2 bg-cream hover:bg-emerald-50 border-2 border-trefoil/30 hover:border-trefoil text-trefoil font-extrabold text-sm px-4 py-3.5 rounded-2xl transition text-center"
+            >
+              <span>Email girlscouts2940@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Pay Troop Dues ($45) via Cheddar Up -->
+        <div class="rounded-3xl bg-white border-2 border-slate-200/90 hover:border-mint/60 shadow-sm p-5 sm:p-6 flex flex-col justify-between gap-4 transition">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-mint bg-emerald-50 px-3 py-1 rounded-full">
+                2026–2027 Troop Dues
+              </span>
+              <span class="text-xs font-semibold text-slate-500">Cheddar Up Portal</span>
+            </div>
+            <h3 class="font-display text-xl font-extrabold text-slate-900">
+              Pay Troop Dues ($45)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Covers annual Girl Scout badges, petals, craft supplies, and troop activity costs for the 2026–2027 troop year. Pay securely online with card or eCheck via Cheddar Up.
+            </p>
+            <div class="text-xs text-slate-700 bg-cream border border-slate-200/80 rounded-2xl p-3 space-y-1">
+              <div class="font-bold text-trefoil">What Troop Dues Fund:</div>
+              <div>• Earned Daisy Petals, Brownie Badges &amp; bridging awards</div>
+              <div>• Meeting supplies, first-aid kits &amp; spring outing deposits</div>
+            </div>
+          </div>
+
+          <div class="pt-1">
+            <a
+              href="https://troop-2940-26-27-dues.cheddarup.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-mint hover:bg-emerald-600 text-white font-extrabold text-sm px-5 py-3.5 rounded-2xl shadow-sm transition text-center"
+            >
+              <span>Pay Troop Dues via Cheddar Up ($45)</span>
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: TROOP AGENDA & VOLUNTEER SIGN-UPS                          -->
+    <!-- ===================================================================== -->
+    <section id="agenda-volunteers" aria-labelledby="agenda-heading" class="rounded-3xl bg-white border border-slate-200/90 shadow-sm p-5 sm:p-8 space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5 pb-5 border-b border-slate-100">
+        <div class="space-y-1 max-w-2xl">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-mint">
+            Tuesday, January 5, 2027 • 5:30–6:30 PM
+          </span>
+          <h2 id="agenda-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight">
+            January 5 Meeting Agenda &amp; Snack Volunteer Sign-Up
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            See what our Daisies and Brownies are earning at our next troop meeting on <strong>Tuesday, January 5</strong>—and sign up to bring a nut-free meeting snack!
+          </p>
+        </div>
+
+        <!-- Volunteer Sign-Up Action Card -->
+        <div class="rounded-2xl bg-berryLight/80 border-2 border-berry/25 p-4 sm:p-5 space-y-3 lg:w-96 shrink-0">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-berry">
+              Snack Volunteer Needed
+            </span>
+            <span class="text-[11px] font-bold text-berry bg-white px-2.5 py-0.5 rounded-full border border-berry/20">
+              SignUp.com Live
+            </span>
+          </div>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            We need a <strong>nut-free snack volunteer</strong> for our January 5 meeting! Claim the snack slot on our Troop 2940 SignUp.com schedule:
+          </p>
+
+          <a
+            id="volunteer-signup-btn"
+            href="https://signup.com/mobileweb/2.0/vspot.html?activitykey=03582398038#choose_event_page"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 bg-berry hover:bg-pink-800 text-white font-extrabold text-sm px-5 py-3 rounded-xl shadow-sm transition text-center"
+          >
+            <span>Sign Up to Bring Jan 5 Snack ↗</span>
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Upcoming Troop Agenda Card (Jan 5 Meeting) -->
+      <div>
+        <div class="rounded-2xl bg-mint/10 border-2 border-mint p-5 sm:p-6 flex flex-col justify-between space-y-3">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs sm:text-sm font-extrabold text-trefoil">Tue, Jan 5, 2027 • 5:30 – 6:30 PM</span>
+              <span class="text-[10px] font-extrabold uppercase bg-trefoil text-white px-2.5 py-0.5 rounded-full">Next Troop Meeting</span>
+            </div>
+            <h3 class="font-display text-base sm:text-lg font-extrabold text-slate-900 mt-2">Cookie Money Math, Budgeting &amp; Goal Decisions</h3>
+            <ul class="mt-2.5 space-y-1.5 text-xs sm:text-sm text-slate-700 list-disc pl-5">
+              <li>Welcome circle &amp; nut-free snack time</li>
+              <li><strong>Daisies:</strong> <em>Money Explorer</em> badge (recognizing coins/bills &amp; making smart money choices)</li>
+              <li><strong>Brownies:</strong> <em>Cookie Decision Maker</em> badge (comparing troop cookie goals &amp; budgeting proceeds)</li>
+              <li>Digital Cookie check-in &amp; upcoming booth season preview</li>
+            </ul>
+          </div>
+          <div class="text-xs font-semibold text-trefoil pt-3 border-t border-mint/30">
+            Volunteer need: 1 nut-free meeting snack volunteer (sign up above!)
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-6 px-4 text-center text-xs text-slate-500 mt-10">
+    <div class="flex items-center justify-center gap-2 mb-1.5">
+      <svg class="w-6 h-6 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M12 45C6 41 5 33 11 30C15 35 16 41 12 45Z" fill="#00B451"/>
+        <path d="M52 45C58 41 59 33 53 30C49 35 48 41 52 45Z" fill="#00B451"/>
+        <path d="M20 50C25 46 39 46 44 50C38 54 26 54 20 50Z" fill="#008B4D"/>
+        <g transform="translate(21, 32)">
+          <ellipse cx="0" cy="-9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+          <ellipse cx="0" cy="9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+          <ellipse cx="-9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+          <ellipse cx="9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+          <ellipse cx="-6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(-45 -6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+          <ellipse cx="6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(-45 6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+          <ellipse cx="6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(45 6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+          <ellipse cx="-6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(45 -6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+          <circle cx="0" cy="0" r="4.8" fill="#F5A623" stroke="#B45309" stroke-width="1.2"/>
+        </g>
+        <g transform="translate(43, 33)">
+          <path d="M-7.5 -2C-7.5 6 -3.5 11.5 0 13.5C3.5 11.5 7.5 6 7.5 -2H-7.5Z" fill="#E09F3E" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M0 -11V-14.5C0 -15.5 1.5 -16 2.5 -15.5" stroke="#5C3414" stroke-width="2" stroke-linecap="round"/>
+          <path d="M-9 -2C-9 -7.5 -5 -11 0 -11C5 -11 9 -7.5 9 -2C5 -1 1 -1 0 -1C-1 -1 -5 -1 -9 -2Z" fill="#8B4513" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M-5 -9.5L1 -2M-1 -10.5L5 -2.5M-7.5 -6L-3 -1.5M5 -9.5L-1 -2M1 -10.5L-5 -2.5M7.5 -6L3 -1.5" stroke="#5C3414" stroke-width="1" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <p class="font-semibold text-slate-700">
+        Troop 2940 • Granbery Community (Daisies + Brownies) • GSMIDTN Service Unit 50
+      </p>
+    </div>
+    <p class="mt-1">
+      Co-Leaders: Laurie Klein &amp; Ashley Ozier • 2026–2027 Troop Year
+    </p>
+  </footer>
+
+  <!-- COOKIE DETAIL & PITCH TIP MODAL -->
+  <div id="cookie-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden transform transition-all">
+      <div id="modal-banner" class="px-6 py-5 bg-trefoil text-white flex items-start justify-between gap-4">
+        <div>
+          <div class="flex items-center gap-2">
+            <span id="modal-price" class="bg-gsGold text-slate-950 font-extrabold text-xs px-2.5 py-0.5 rounded-full">$6/pkg</span>
+            <span id="modal-count" class="text-xs font-semibold text-emerald-100">~30 cookies/pkg</span>
+          </div>
+          <h3 id="modal-title" class="font-display text-2xl font-extrabold mt-1.5">Thin Mints®</h3>
+          <p id="modal-tagline" class="text-xs sm:text-sm text-emerald-100 font-medium mt-0.5">Crispy &amp; Minty</p>
+        </div>
+        <button id="close-modal-btn" type="button" aria-label="Close cookie details" class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 flex items-center justify-center text-white font-bold transition">
+          ✕
+        </button>
+      </div>
+
+      <div class="p-6 space-y-5">
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Tasting Description</h4>
+          <p id="modal-desc" class="text-sm sm:text-base text-slate-700 mt-1 leading-relaxed"></p>
+        </div>
+
+        <div id="modal-tags" class="flex flex-wrap gap-1.5"></div>
+
+        <div class="rounded-2xl bg-cream border border-slate-200 p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-trefoil">
+            Fun Flavor Pairing Idea
+          </div>
+          <p id="modal-pairing" class="text-sm text-slate-700 mt-1"></p>
+        </div>
+
+        <div class="rounded-2xl bg-emerald-50 border-2 border-mint/40 p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-trefoil">
+            Daisy &amp; Brownie Customer Pitch Tip
+          </div>
+          <p id="modal-pitch" class="text-sm font-semibold text-slate-900 mt-1 italic"></p>
+        </div>
+
+        <button id="modal-done-btn" type="button" class="w-full py-3 rounded-2xl bg-trefoil hover:bg-trefoilDark text-white font-bold text-sm transition">
+          Got It! Back to Hub
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE JAVASCRIPT -->
+  <script>
+    // =========================================================================
+    // 1. TROOP 2940 FAMILY STATUS DATA (ALL 11 REAL MYGS ROSTER PHONE PINS)
+    // =========================================================================
+    const FAMILY_STATUS_BY_PIN = {
+      '9560': {
+        scoutDisplay: 'Anna L.',
+        level: 'Daisy',
+        troopDues: 'paid',
+        duesNote: 'Paid in full ($45)',
+        permissionForm: 'on_file',
+        cookieCaregiver: 'needed',
+        cookieNote: 'Required before taking paper or Digital Cookie orders'
+      },
+      '2080': {
+        scoutDisplay: 'Cora C.',
+        level: 'Daisy',
+        troopDues: 'paid',
+        duesNote: 'Paid in full ($45)',
+        permissionForm: 'on_file',
+        cookieCaregiver: 'needed',
+        cookieNote: 'Required before taking paper or Digital Cookie orders'
+      },
+      '5215': {
+        scoutDisplay: 'Ela S.',
+        level: 'Brownie',
+        troopDues: 'needed',
+        duesNote: 'Annual 2026–2027 troop activity & badge fund ($45)',
+        permissionForm: 'needed',
+        cookieCaregiver: 'submitted',
+        cookieNote: 'Submitted for 2027 Cookie Season'
+      },
+      '2381': {
+        scoutDisplay: 'Ella M.',
+        level: 'Brownie',
+        troopDues: 'needed',
+        duesNote: 'Annual 2026–2027 troop activity & badge fund ($45)',
+        permissionForm: 'needed',
+        cookieCaregiver: 'submitted',
+        cookieNote: 'Submitted for 2027 Cookie Season'
+      },
+      '8464': {
+        scoutDisplay: 'Emerson "Emme" H.',
+        level: 'Daisy',
+        troopDues: 'paid',
+        duesNote: 'Paid in full ($45)',
+        permissionForm: 'on_file',
+        cookieCaregiver: 'submitted',
+        cookieNote: 'Submitted for 2027 Cookie Season'
+      },
+      '3482': {
+        scoutDisplay: 'Emery D.',
+        level: 'Daisy',
+        troopDues: 'paid',
+        duesNote: 'Paid in full ($45)',
+        permissionForm: 'on_file',
+        cookieCaregiver: 'submitted',
+        cookieNote: 'Submitted for 2027 Cookie Season'
+      },
+      '8909': {
+        scoutDisplay: 'Gabrielle "Gabbie" H.',
+        level: 'Daisy',
+        troopDues: 'paid',
+        duesNote: 'Paid in full ($45)',
+        permissionForm: 'on_file',
+        cookieCaregiver: 'submitted',
+        cookieNote: 'Submitted for 2027 Cookie Season'
+      },
+      '9243': {
+        scoutDisplay: 'June N.',
+        level: 'Daisy',
+        troopDues: 'paid',
+        duesNote: 'Paid in full ($45)',
+        permissionForm: 'on_file',
+        cookieCaregiver: 'submitted',
+        cookieNote: 'Submitted for 2027 Cookie Season'
+      },
+      '3488': {
+        scoutDisplay: 'Margot K.',
+        level: 'Brownie',
+        troopDues: 'paid',
+        duesNote: 'Paid in full ($45)',
+        permissionForm: 'on_file',
+        cookieCaregiver: 'submitted',
+        cookieNote: 'Submitted for 2027 Cookie Season'
+      },
+      '4776': {
+        scoutDisplay: 'Oakley S.',
+        level: 'Brownie',
+        troopDues: 'paid',
+        duesNote: 'Paid in full ($45)',
+        permissionForm: 'on_file',
+        cookieCaregiver: 'submitted',
+        cookieNote: 'Submitted for 2027 Cookie Season'
+      },
+      '0691': {
+        scoutDisplay: 'Sawyer O.',
+        level: 'Daisy',
+        troopDues: 'paid',
+        duesNote: 'Paid in full ($45)',
+        permissionForm: 'needed',
+        cookieCaregiver: 'submitted',
+        cookieNote: 'Submitted for 2027 Cookie Season'
+      }
+    };
+
+    // =========================================================================
+    // 2. TROOP PROGRESS BARS & PRIVATE 4-DIGIT PIN FAMILY LOOKUP
+    // =========================================================================
+    function updateProgressBars() {
+      const records = Object.values(FAMILY_STATUS_BY_PIN);
+      const total = records.length || 11;
+      const duesPaid = records.filter((r) => r.troopDues === 'paid').length;
+      const permOnFile = records.filter((r) => r.permissionForm === 'on_file').length;
+      const cookieSubmitted = records.filter((r) => r.cookieCaregiver === 'submitted').length;
+
+      const duesPct = Math.round((duesPaid / total) * 100);
+      const permPct = Math.round((permOnFile / total) * 100);
+      const cookiePct = Math.round((cookieSubmitted / total) * 100);
+
+      const duesLabel = document.getElementById('prog-dues-label');
+      const duesBar = document.getElementById('prog-dues-bar');
+      const duesSub = document.getElementById('prog-dues-sub');
+      const duesAria = document.getElementById('prog-dues-aria');
+      if (duesLabel) duesLabel.innerHTML = `${duesPaid} of ${total} <span class="font-normal text-slate-500">paid</span>`;
+      if (duesBar) duesBar.style.width = `${(duesPaid / total) * 100}%`;
+      if (duesSub) duesSub.textContent = `${duesPct}% complete • ${total - duesPaid} remaining`;
+      if (duesAria) duesAria.setAttribute('aria-valuenow', String(duesPaid));
+
+      const permLabel = document.getElementById('prog-perm-label');
+      const permBar = document.getElementById('prog-perm-bar');
+      const permSub = document.getElementById('prog-perm-sub');
+      const permAria = document.getElementById('prog-perm-aria');
+      if (permLabel) permLabel.innerHTML = `${permOnFile} of ${total} <span class="font-normal text-slate-500">on file</span>`;
+      if (permBar) permBar.style.width = `${(permOnFile / total) * 100}%`;
+      if (permSub) permSub.textContent = `${permPct}% on file • Required for outings & cookie booths`;
+      if (permAria) permAria.setAttribute('aria-valuenow', String(permOnFile));
+
+      const cookieLabel = document.getElementById('prog-cookie-label');
+      const cookieBar = document.getElementById('prog-cookie-bar');
+      const cookieSub = document.getElementById('prog-cookie-sub');
+      const cookieAria = document.getElementById('prog-cookie-aria');
+      if (cookieLabel) cookieLabel.innerHTML = `${cookieSubmitted} of ${total} <span class="font-normal text-slate-500">submitted</span>`;
+      if (cookieBar) cookieBar.style.width = `${(cookieSubmitted / total) * 100}%`;
+      if (cookieSub) cookieSub.textContent = `${cookiePct}% submitted • ${total - cookieSubmitted} remaining`;
+      if (cookieAria) cookieAria.setAttribute('aria-valuenow', String(cookieSubmitted));
+    }
+
+    const pinForm = document.getElementById('pin-lookup-form');
+    const pinInput = document.getElementById('pinInput');
+    const pinPlaceholder = document.getElementById('pin-placeholder');
+    const pinError = document.getElementById('pin-error');
+    const pinResult = document.getElementById('pinResult');
+    const clearPinBtn = document.getElementById('clear-pin-btn');
+
+    function lookupFamilyPin(rawPin) {
+      const cleaned = (rawPin || '').replace(/\D/g, '').slice(0, 4);
+      if (pinInput) pinInput.value = cleaned;
+
+      if (pinPlaceholder) pinPlaceholder.classList.add('hidden');
+      if (pinError) pinError.classList.add('hidden');
+      if (pinResult) pinResult.classList.add('hidden');
+
+      const record = FAMILY_STATUS_BY_PIN[cleaned];
+      if (!record) {
+        if (pinError) pinError.classList.remove('hidden');
+        return;
+      }
+
+      const levelBadgeEl = document.getElementById('result-level-badge');
+      const scoutNameEl = document.getElementById('result-scout-name');
+      if (levelBadgeEl) levelBadgeEl.textContent = `${record.level} • Active Action Items • Troop 2940`;
+      if (scoutNameEl) scoutNameEl.textContent = `Girl Scout: ${record.scoutDisplay}`;
+
+      // Row 1: Troop Dues ($45)
+      const duesBadge = document.getElementById('result-dues-badge');
+      const duesNote = document.getElementById('result-dues-note');
+      const duesCta = document.getElementById('result-dues-cta');
+      if (duesNote) duesNote.textContent = record.duesNote;
+      if (record.troopDues === 'paid') {
+        if (duesBadge) {
+          duesBadge.textContent = 'Paid in Full';
+          duesBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil';
+        }
+        if (duesCta) duesCta.classList.add('hidden');
+      } else {
+        if (duesBadge) {
+          duesBadge.textContent = 'Needed';
+          duesBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-rose-100 text-rose-800';
+        }
+        if (duesCta) duesCta.classList.remove('hidden');
+      }
+
+      // Row 2: Activity Permission & Health History Form
+      const permBadge = document.getElementById('result-perm-badge');
+      const permNote = document.getElementById('result-perm-note');
+      const permPdfCta = document.getElementById('result-perm-pdf-cta');
+      const permEmailCta = document.getElementById('result-perm-email-cta');
+      if (record.permissionForm === 'on_file') {
+        if (permBadge) {
+          permBadge.textContent = 'On File';
+          permBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil';
+        }
+        if (permNote) permNote.textContent = 'Signed annual form on file with Troop 2940';
+        if (permPdfCta) permPdfCta.classList.add('hidden');
+        if (permEmailCta) permEmailCta.classList.add('hidden');
+      } else {
+        if (permBadge) {
+          permBadge.textContent = 'Missing';
+          permBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-rose-100 text-rose-800';
+        }
+        if (permNote) permNote.textContent = 'Download PDF, sign & email to girlscouts2940@gmail.com';
+        if (permPdfCta) permPdfCta.classList.remove('hidden');
+        if (permEmailCta) {
+          permEmailCta.href = `mailto:girlscouts2940@gmail.com?subject=${encodeURIComponent('Troop 2940 Health History Form - ' + record.scoutDisplay)}`;
+          permEmailCta.classList.remove('hidden');
+        }
+      }
+
+      // Row 3: 2027 Cookie Caregiver Form
+      const cookieBadge = document.getElementById('result-cookie-badge');
+      const cookieNote = document.getElementById('result-cookie-note');
+      const cookieCta = document.getElementById('result-cookie-cta');
+      if (cookieNote) cookieNote.textContent = record.cookieNote;
+      if (record.cookieCaregiver === 'submitted') {
+        if (cookieBadge) {
+          cookieBadge.textContent = 'Submitted';
+          cookieBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil';
+        }
+        if (cookieCta) cookieCta.classList.add('hidden');
+      } else {
+        if (cookieBadge) {
+          cookieBadge.textContent = 'Pending';
+          cookieBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-amber-100 text-amber-900';
+        }
+        if (cookieCta) cookieCta.classList.remove('hidden');
+      }
+
+      if (pinResult) pinResult.classList.remove('hidden');
+    }
+
+    if (pinForm) {
+      pinForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        lookupFamilyPin(pinInput ? pinInput.value : '');
+      });
+    }
+
+    if (clearPinBtn) {
+      clearPinBtn.addEventListener('click', () => {
+        if (pinInput) pinInput.value = '';
+        if (pinResult) pinResult.classList.add('hidden');
+        if (pinError) pinError.classList.add('hidden');
+        if (pinPlaceholder) pinPlaceholder.classList.remove('hidden');
+      });
+    }
+
+    // =========================================================================
+    // 4. 2027 COOKIE DATASET & FLAVOR EXPLORER
+    // =========================================================================
+    const COOKIES = [
+      {
+        id: 'thin-mints',
+        name: 'Thin Mints®',
+        price: 5,
+        priceLabel: '$5/pkg',
+        category: 'classic6',
+        peanutFree: true,
+        vegan: true,
+        isNew: false,
+        onlineOnly: false,
+        flavorTag: 'Crispy & Minty',
+        count: '~30 cookies/pkg',
+        accentColor: '#008B4D',
+        description: 'Crisp chocolate wafers dipped in rich chocolaty coating made with natural oil of peppermint.',
+        tags: ['Vegan', 'Peanut-Free', '#1 Best Seller'],
+        pairing: 'Pop a sleeve in the freezer and crumble over vanilla ice cream or serve alongside hot cocoa!',
+        pitch: '"Thin Mints are our #1 bestseller! They’re crispy, minty, vegan, and taste amazing straight out of the freezer!"'
+      },
+      {
+        id: 'samoas',
+        name: 'Samoas®',
+        price: 5,
+        priceLabel: '$5/pkg',
+        category: 'classic6',
+        peanutFree: true,
+        vegan: false,
+        isNew: false,
+        onlineOnly: false,
+        flavorTag: 'Caramel & Coconut',
+        count: '~15 cookies/pkg',
+        accentColor: '#6B3FA0',
+        description: 'Crisp ring-shaped cookies coated in chewy caramel, sprinkled with toasted coconut, and striped with dark chocolaty coating.',
+        tags: ['Peanut-Free', 'Real Coconut & Cocoa'],
+        pairing: 'Pairs wonderfully with morning coffee or afternoon iced tea for a sweet, chewy crunch.',
+        pitch: '"If you love chewy caramel, toasted coconut, and dark chocolate stripes, Samoas are the ultimate treat!"'
+      },
+      {
+        id: 'tagalongs',
+        name: 'Tagalongs®',
+        price: 5,
+        priceLabel: '$5/pkg',
+        category: 'classic6',
+        peanutFree: false,
+        vegan: false,
+        isNew: false,
+        onlineOnly: false,
+        flavorTag: 'Creamy Peanut Butter',
+        count: '~15 cookies/pkg',
+        accentColor: '#C82829',
+        description: 'Crispy vanilla cookies layered with creamy peanut butter and covered in a smooth chocolaty coating.',
+        tags: ['Real Peanut Butter & Cocoa'],
+        pairing: 'Enjoy with a cold glass of milk—the sweet-and-salty peanut butter layer melts in your mouth.',
+        pitch: '"Tagalongs have a thick layer of creamy peanut butter on a crispy cookie, dipped in smooth chocolate!"'
+      },
+      {
+        id: 'dosidos',
+        name: 'Do-si-dos®',
+        price: 5,
+        priceLabel: '$5/pkg',
+        category: 'classic6',
+        peanutFree: false,
+        vegan: false,
+        isNew: false,
+        onlineOnly: false,
+        flavorTag: 'Oatmeal & Peanut Butter',
+        count: '~20 cookies/pkg',
+        accentColor: '#E07A16',
+        description: 'Crunchy, golden oatmeal sandwich cookies filled with smooth, creamy peanut butter.',
+        tags: ['Whole Grain Oats', 'Real Peanut Butter'],
+        pairing: 'Great for lunchboxes or dipping into warm spiced apple cider.',
+        pitch: '"Do-si-dos are crunchy golden oatmeal sandwich cookies with creamy peanut butter right in the middle!"'
+      },
+      {
+        id: 'trefoils',
+        name: 'Trefoils®',
+        price: 5,
+        priceLabel: '$5/pkg',
+        category: 'classic6',
+        peanutFree: true,
+        vegan: false,
+        isNew: false,
+        onlineOnly: false,
+        flavorTag: 'Buttery Shortbread',
+        count: '~38 cookies/pkg',
+        accentColor: '#0077B6',
+        description: 'Iconic, delicate-tasting traditional shortbread cookies shaped like the classic Girl Scout Trefoil.',
+        tags: ['Peanut-Free', 'Original Recipe'],
+        pairing: 'Serve with fresh berries and whipped cream—or use as the crust for a homemade cheesecake!',
+        pitch: '"Trefoils are our classic buttery shortbread recipe—and you get about 38 cookies in every box!"'
+      },
+      {
+        id: 'lemon-ups',
+        name: 'Lemon-Ups®',
+        price: 5,
+        priceLabel: '$5/pkg',
+        category: 'classic6',
+        peanutFree: true,
+        vegan: false,
+        isNew: false,
+        onlineOnly: false,
+        flavorTag: 'Zesty Lemon',
+        count: '~12 cookies/pkg',
+        accentColor: '#D99B00',
+        description: 'Naturally flavored crispy lemon cookies baked with inspiring Girl Scout messages stamped on top.',
+        tags: ['Peanut-Free', 'Natural Lemon Flavor'],
+        pairing: 'Bright and refreshing with iced tea, lemonade, or lemon sorbet.',
+        pitch: '"Lemon-Ups are crispy, zesty lemon cookies with encouraging Girl Scout messages baked right onto the cookie!"'
+      },
+      {
+        id: 'adventurefuls',
+        name: 'Adventurefuls®',
+        price: 5,
+        priceLabel: '$5/pkg',
+        category: 'classic6',
+        peanutFree: true,
+        vegan: false,
+        isNew: false,
+        onlineOnly: false,
+        flavorTag: 'Rich Brownie & Sea Salt',
+        count: '~15 cookies/pkg',
+        accentColor: '#3B2F2F',
+        description: 'Indulgent brownie-inspired cookies topped with caramel-flavored crème and a hint of sea salt.',
+        tags: ['Peanut-Free', 'Real Cocoa'],
+        pairing: 'Warm slightly for 5 seconds and serve next to a scoop of caramel swirl or vanilla bean ice cream.',
+        pitch: '"Adventurefuls taste just like a fudgy brownie topped with caramel crème and a tiny sprinkle of sea salt!"'
+      },
+      {
+        id: 'exploremores',
+        name: 'Exploremores™',
+        price: 5,
+        priceLabel: '$5/pkg • Year 2!',
+        category: 'classic6',
+        peanutFree: true,
+        vegan: false,
+        isNew: true,
+        onlineOnly: false,
+        flavorTag: 'Rocky Road Sandwich',
+        count: '~18 cookies/pkg',
+        accentColor: '#006643',
+        description: 'Rocky Road ice cream-inspired sandwich cookies filled with flavors of chocolate, marshmallow, and toasted almond crème.',
+        tags: ['Back for Year 2!', 'Peanut-Free (Contains Almonds)'],
+        pairing: 'Pair with a mug of hot chocolate or crush over a sundae for instant Rocky Road flavor.',
+        pitch: '"Have you tried our brand-new 2027 cookie? Exploremores taste like Rocky Road ice cream with chocolate, marshmallow, and toasted almond crème!"'
+      },
+      {
+        id: 'toffee-tastic',
+        name: 'Toffee-tastic®',
+        price: 6,
+        priceLabel: '$6/pkg',
+        category: 'specialty7',
+        peanutFree: true,
+        vegan: false,
+        isNew: false,
+        onlineOnly: false,
+        flavorTag: 'Crunchy Butter Toffee',
+        count: '~14 cookies/pkg',
+        accentColor: '#008B8B',
+        description: 'Rich, buttery shortbread-style cookies packed with sweet, golden crunchy toffee bits.',
+        tags: ['Certified Gluten-Free', 'Peanut-Free'],
+        pairing: 'Delicious alongside afternoon coffee or crumbled over butter pecan ice cream.',
+        pitch: '"Toffee-tastic is Certified Gluten-Free and packed with rich butter shortbread and crunchy golden toffee bits!"'
+      },
+      {
+        id: 'sparkables',
+        name: 'Girl Scout Sparkables™',
+        price: 6,
+        priceLabel: '$6/pkg • Online Only',
+        category: 'specialty7',
+        peanutFree: true,
+        vegan: true,
+        isNew: true,
+        onlineOnly: true,
+        flavorTag: 'Oatmeal Choc Chip & Sprinkles',
+        count: 'Online Direct-Ship',
+        accentColor: '#B8296B',
+        description: 'Crunchy oatmeal cookies featuring chocolate chips and colorful sprinkles (made with Partake for GSUSA Direct-Ship).',
+        tags: ['Top-9 Allergen Free', 'Gluten-Free', 'Vegan', 'Online Only'],
+        pairing: 'A colorful birthday-party-style crunch with oat milk or dairy-free ice cream.',
+        pitch: '"Available through our Digital Cookie online link, Sparkables are Top-9 Allergen Free, gluten-free, vegan, and full of chocolate chips and sprinkles!"'
+      },
+      {
+        id: 'patch-pals',
+        name: 'Patch Pals™ Dog Treats',
+        price: 9,
+        priceLabel: '$9/box • Online Only',
+        category: 'dog9',
+        peanutFree: true,
+        vegan: false,
+        isNew: true,
+        onlineOnly: true,
+        flavorTag: 'Blueberry Muffin for Pups',
+        count: 'Online Direct-Ship (For Dogs!)',
+        accentColor: '#4F46E5',
+        description: 'Soft-baked blueberry muffin-flavored dog treats made with BARK (crafted for four-legged friends, not humans!).',
+        tags: ['Dog Treats', 'Online Only'],
+        pairing: 'A tail-wagging reward for family pups—shipped straight to your door via Digital Cookie!',
+        pitch: '"Don’t forget your puppy! We even have soft-baked blueberry muffin Patch Pals dog treats for $9/box on our Digital Cookie website!"'
+      }
+    ];
+
+    let activeFilter = 'all';
+    let searchQuery = '';
+
+    const cookieGrid = document.getElementById('cookie-grid');
+    const emptyState = document.getElementById('empty-state');
+    const searchInput = document.getElementById('cookie-search');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const modal = document.getElementById('cookie-modal');
+
+    function renderCookies() {
+      if (!cookieGrid) return;
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = COOKIES.filter((cookie) => {
+        if (activeFilter === 'classic6' && cookie.category !== 'classic6') return false;
+        if (activeFilter === 'specialty7' && cookie.category !== 'specialty7') return false;
+        if (activeFilter === 'peanutFree' && !cookie.peanutFree) return false;
+        if (activeFilter === 'vegan' && !cookie.vegan) return false;
+
+        if (q) {
+          const haystack = [
+            cookie.name,
+            cookie.flavorTag,
+            cookie.description,
+            ...cookie.tags
+          ].join(' ').toLowerCase();
+          return haystack.includes(q);
+        }
+        return true;
+      });
+
+      cookieGrid.innerHTML = '';
+
+      if (filtered.length === 0) {
+        if (emptyState) emptyState.classList.remove('hidden');
+        return;
+      }
+      if (emptyState) emptyState.classList.add('hidden');
+
+      filtered.forEach((cookie) => {
+        const card = document.createElement('article');
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', `View flavor pairing and pitch tip for ${cookie.name}`);
+        card.className =
+          'group rounded-3xl bg-white border border-slate-200/90 hover:border-mint shadow-sm hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden cursor-pointer focus:outline-none focus:ring-2 focus:ring-mint';
+
+        const badgesHtml = cookie.tags
+          .map((tag) => {
+            let badgeStyle = 'bg-slate-100 text-slate-700';
+            if (tag.includes('New')) badgeStyle = 'bg-gsGold/25 text-amber-950 font-extrabold';
+            else if (tag.includes('Vegan') || tag.includes('Allergen')) badgeStyle = 'bg-emerald-50 text-trefoil font-bold';
+            else if (tag.includes('Gluten-Free')) badgeStyle = 'bg-cyan-50 text-cyan-900 font-bold';
+            else if (tag.includes('Best Seller')) badgeStyle = 'bg-mint/15 text-trefoil font-bold';
+            else if (tag.includes('Online') || tag.includes('Dog')) badgeStyle = 'bg-berryLight text-berry font-bold';
+            return `<span class="text-[11px] px-2.5 py-0.5 rounded-full ${badgeStyle}">${tag}</span>`;
+          })
+          .join('');
+
+        card.innerHTML = `
+          <div>
+            <div class="h-2.5 w-full" style="background-color: ${cookie.accentColor};"></div>
+            <div class="p-5">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                    ${cookie.flavorTag}
+                  </span>
+                  <h3 class="font-display text-lg font-extrabold text-slate-900 group-hover:text-trefoil transition mt-0.5">
+                    ${cookie.name}
+                  </h3>
+                </div>
+                <span class="shrink-0 text-xs font-extrabold px-3 py-1 rounded-full ${
+                  cookie.price === 5
+                    ? 'bg-trefoil text-white'
+                    : cookie.price === 6
+                    ? 'bg-gsGold text-slate-950'
+                    : 'bg-berry text-white'
+                }">
+                  ${cookie.priceLabel}
+                </span>
+              </div>
+
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                ${cookie.description}
+              </p>
+
+              <div class="mt-3.5 flex flex-wrap gap-1.5">
+                ${badgesHtml}
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 py-3 bg-cream/80 border-t border-slate-100 flex items-center justify-between text-xs">
+            <span class="font-semibold text-slate-500">${cookie.count}</span>
+            <span class="font-extrabold text-trefoil group-hover:translate-x-0.5 transition-transform inline-flex items-center gap-1">
+              Pitch Tip &amp; Pairing →
+            </span>
+          </div>
+        `;
+
+        card.addEventListener('click', () => openCookieModal(cookie));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openCookieModal(cookie);
+          }
+        });
+
+        cookieGrid.appendChild(card);
+      });
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.filter;
+        filterButtons.forEach((b) => {
+          b.classList.remove('active', 'bg-trefoil', 'text-white', 'shadow-sm');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        });
+        btn.classList.add('active', 'bg-trefoil', 'text-white', 'shadow-sm');
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        renderCookies();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderCookies();
+      });
+    }
+
+    const resetFiltersBtn = document.getElementById('reset-filters-btn');
+    if (resetFiltersBtn) {
+      resetFiltersBtn.addEventListener('click', () => {
+        activeFilter = 'all';
+        searchQuery = '';
+        if (searchInput) searchInput.value = '';
+        if (filterButtons[0]) filterButtons[0].click();
+      });
+    }
+
+    function openCookieModal(cookie) {
+      if (!modal) return;
+      document.getElementById('modal-banner').style.backgroundColor = cookie.accentColor;
+      document.getElementById('modal-price').textContent = cookie.priceLabel;
+      document.getElementById('modal-count').textContent = cookie.count;
+      document.getElementById('modal-title').textContent = cookie.name;
+      document.getElementById('modal-tagline').textContent = cookie.flavorTag;
+      document.getElementById('modal-desc').textContent = cookie.description;
+      document.getElementById('modal-pairing').textContent = cookie.pairing;
+      document.getElementById('modal-pitch').textContent = cookie.pitch;
+
+      document.getElementById('modal-tags').innerHTML = cookie.tags
+        .map(
+          (t) =>
+            `<span class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">${t}</span>`
+        )
+        .join('');
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      const closeBtn = document.getElementById('close-modal-btn');
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeCookieModal() {
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    const closeModalBtn = document.getElementById('close-modal-btn');
+    const modalDoneBtn = document.getElementById('modal-done-btn');
+    if (closeModalBtn) closeModalBtn.addEventListener('click', closeCookieModal);
+    if (modalDoneBtn) modalDoneBtn.addEventListener('click', closeCookieModal);
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeCookieModal();
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (modal && !modal.classList.contains('hidden')) closeCookieModal();
+      }
+    });
+
+    // =========================================================================
+    // 5. CUSTOMER ORDER & TROOP PROCEEDS CALCULATOR ($0.85 / BOX)
+    // =========================================================================
+    const TROOP_PROCEEDS_PER_BOX = 0.65;
+
+    function updateOrderCalculator() {
+      const classicInput = document.getElementById('classicBoxesInput');
+      const specialtyInput = document.getElementById('specialtyBoxesInput');
+      const patchPalsInput = document.getElementById('patchPalsBoxesInput');
+      const cashInput = document.getElementById('cashGivenInput');
+
+      const classicBoxes = Math.max(0, Math.floor(Number(classicInput ? classicInput.value : 0) || 0));
+      const specialtyBoxes = Math.max(0, Math.floor(Number(specialtyInput ? specialtyInput.value : 0) || 0));
+      const patchPalsBoxes = Math.max(0, Math.floor(Number(patchPalsInput ? patchPalsInput.value : 0) || 0));
+
+      if (classicInput && String(classicInput.value) !== String(classicBoxes) && classicInput.value !== '') {
+        classicInput.value = classicBoxes;
+      }
+      if (specialtyInput && String(specialtyInput.value) !== String(specialtyBoxes) && specialtyInput.value !== '') {
+        specialtyInput.value = specialtyBoxes;
+      }
+      if (patchPalsInput && String(patchPalsInput.value) !== String(patchPalsBoxes) && patchPalsInput.value !== '') {
+        patchPalsInput.value = patchPalsBoxes;
+      }
+
+      const totalBoxes = classicBoxes + specialtyBoxes + patchPalsBoxes;
+      const classicSubtotal = classicBoxes * 5;
+      const specialtySubtotal = specialtyBoxes * 6;
+      const patchPalsSubtotal = patchPalsBoxes * 9;
+      const totalDue = classicSubtotal + specialtySubtotal + patchPalsSubtotal;
+      const troopProceeds = totalBoxes * TROOP_PROCEEDS_PER_BOX;
+
+      const summaryEl = document.getElementById('order-box-summary');
+      const totalDueEl = document.getElementById('customer-total-due');
+      const breakdownEl = document.getElementById('customer-box-breakdown');
+      const proceedsEl = document.getElementById('troop-proceeds-earned');
+
+      if (summaryEl) {
+        const parts = [];
+        if (classicBoxes > 0) parts.push(`${classicBoxes} × $5`);
+        if (specialtyBoxes > 0) parts.push(`${specialtyBoxes} × $6`);
+        if (patchPalsBoxes > 0) parts.push(`${patchPalsBoxes} × $9`);
+        const boxWord = totalBoxes === 1 ? 'box' : 'boxes';
+        summaryEl.textContent =
+          totalBoxes > 0 ? `${totalBoxes} ${boxWord} total (${parts.join(' + ')})` : '0 boxes selected';
+      }
+
+      if (totalDueEl) totalDueEl.textContent = `$${totalDue.toFixed(2)}`;
+      if (breakdownEl) {
+        if (totalBoxes === 0) {
+          breakdownEl.textContent = 'Add boxes on the left to calculate';
+        } else {
+          const lineParts = [];
+          if (classicBoxes > 0) lineParts.push(`${classicBoxes} classic ($${classicSubtotal})`);
+          if (specialtyBoxes > 0) lineParts.push(`${specialtyBoxes} specialty ($${specialtySubtotal})`);
+          if (patchPalsBoxes > 0) lineParts.push(`${patchPalsBoxes} Patch Pals ($${patchPalsSubtotal})`);
+          breakdownEl.textContent = lineParts.join(' + ');
+        }
+      }
+      if (proceedsEl) proceedsEl.textContent = `$${troopProceeds.toFixed(2)}`;
+
+      // Optional Cash Change Helper
+      const changeCard = document.getElementById('change-due-card');
+      const changeAmountEl = document.getElementById('change-due-amount');
+      const cashNoteEl = document.getElementById('cash-given-note');
+      const clearCashBtn = document.getElementById('clear-cash-btn');
+      const rawCash = cashInput ? cashInput.value.trim() : '';
+
+      if (rawCash !== '' && !Number.isNaN(Number(rawCash))) {
+        const cashGiven = Math.max(0, Number(rawCash));
+        const diff = cashGiven - totalDue;
+        if (changeCard) changeCard.classList.remove('hidden');
+        if (clearCashBtn) clearCashBtn.classList.remove('hidden');
+
+        if (diff >= 0) {
+          if (cashNoteEl) cashNoteEl.textContent = `Cash received: $${cashGiven.toFixed(2)}`;
+          if (changeAmountEl) {
+            changeAmountEl.textContent = `$${diff.toFixed(2)}`;
+            changeAmountEl.className = 'font-display text-2xl sm:text-3xl font-extrabold text-gsGold shrink-0';
+          }
+        } else {
+          if (cashNoteEl) cashNoteEl.textContent = `Cash received: $${cashGiven.toFixed(2)} (short $${Math.abs(diff).toFixed(2)})`;
+          if (changeAmountEl) {
+            changeAmountEl.textContent = `-$${Math.abs(diff).toFixed(2)}`;
+            changeAmountEl.className = 'font-display text-2xl sm:text-3xl font-extrabold text-amber-200 shrink-0';
+          }
+        }
+      } else {
+        if (changeCard) changeCard.classList.add('hidden');
+        if (clearCashBtn) clearCashBtn.classList.add('hidden');
+      }
+    }
+
+    const classicBoxesInputEl = document.getElementById('classicBoxesInput');
+    const specialtyBoxesInputEl = document.getElementById('specialtyBoxesInput');
+    const patchPalsBoxesInputEl = document.getElementById('patchPalsBoxesInput');
+    const cashGivenInputEl = document.getElementById('cashGivenInput');
+
+    if (classicBoxesInputEl) {
+      classicBoxesInputEl.addEventListener('input', updateOrderCalculator);
+    }
+    if (specialtyBoxesInputEl) {
+      specialtyBoxesInputEl.addEventListener('input', updateOrderCalculator);
+    }
+    if (patchPalsBoxesInputEl) {
+      patchPalsBoxesInputEl.addEventListener('input', updateOrderCalculator);
+    }
+    if (cashGivenInputEl) {
+      cashGivenInputEl.addEventListener('input', updateOrderCalculator);
+    }
+
+    const classicDecBtn = document.getElementById('classic-dec-btn');
+    const classicIncBtn = document.getElementById('classic-inc-btn');
+    if (classicDecBtn && classicBoxesInputEl) {
+      classicDecBtn.addEventListener('click', () => {
+        const curr = parseInt(classicBoxesInputEl.value, 10) || 0;
+        classicBoxesInputEl.value = Math.max(0, curr - 1);
+        updateOrderCalculator();
+      });
+    }
+    if (classicIncBtn && classicBoxesInputEl) {
+      classicIncBtn.addEventListener('click', () => {
+        const curr = parseInt(classicBoxesInputEl.value, 10) || 0;
+        classicBoxesInputEl.value = curr + 1;
+        updateOrderCalculator();
+      });
+    }
+
+    const specialtyDecBtn = document.getElementById('specialty-dec-btn');
+    const specialtyIncBtn = document.getElementById('specialty-inc-btn');
+    if (specialtyDecBtn && specialtyBoxesInputEl) {
+      specialtyDecBtn.addEventListener('click', () => {
+        const curr = parseInt(specialtyBoxesInputEl.value, 10) || 0;
+        specialtyBoxesInputEl.value = Math.max(0, curr - 1);
+        updateOrderCalculator();
+      });
+    }
+    if (specialtyIncBtn && specialtyBoxesInputEl) {
+      specialtyIncBtn.addEventListener('click', () => {
+        const curr = parseInt(specialtyBoxesInputEl.value, 10) || 0;
+        specialtyBoxesInputEl.value = curr + 1;
+        updateOrderCalculator();
+      });
+    }
+
+    const patchPalsDecBtn = document.getElementById('patchpals-dec-btn');
+    const patchPalsIncBtn = document.getElementById('patchpals-inc-btn');
+    if (patchPalsDecBtn && patchPalsBoxesInputEl) {
+      patchPalsDecBtn.addEventListener('click', () => {
+        const curr = parseInt(patchPalsBoxesInputEl.value, 10) || 0;
+        patchPalsBoxesInputEl.value = Math.max(0, curr - 1);
+        updateOrderCalculator();
+      });
+    }
+    if (patchPalsIncBtn && patchPalsBoxesInputEl) {
+      patchPalsIncBtn.addEventListener('click', () => {
+        const curr = parseInt(patchPalsBoxesInputEl.value, 10) || 0;
+        patchPalsBoxesInputEl.value = curr + 1;
+        updateOrderCalculator();
+      });
+    }
+
+    document.querySelectorAll('.quick-add-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const tier = btn.dataset.addTier;
+        const qty = parseInt(btn.dataset.addQty, 10) || 0;
+        const targetInput =
+          tier === 'specialty'
+            ? specialtyBoxesInputEl
+            : tier === 'patchpals'
+            ? patchPalsBoxesInputEl
+            : classicBoxesInputEl;
+        if (!targetInput) return;
+        const curr = parseInt(targetInput.value, 10) || 0;
+        targetInput.value = curr + qty;
+        updateOrderCalculator();
+      });
+    });
+
+    document.querySelectorAll('.cash-bill-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (!cashGivenInputEl) return;
+        cashGivenInputEl.value = btn.dataset.cash;
+        updateOrderCalculator();
+      });
+    });
+
+    const clearCashBtnEl = document.getElementById('clear-cash-btn');
+    if (clearCashBtnEl && cashGivenInputEl) {
+      clearCashBtnEl.addEventListener('click', () => {
+        cashGivenInputEl.value = '';
+        updateOrderCalculator();
+      });
+    }
+
+    const calcResetBtn = document.getElementById('calc-reset-btn');
+    if (calcResetBtn) {
+      calcResetBtn.addEventListener('click', () => {
+        if (classicBoxesInputEl) classicBoxesInputEl.value = 0;
+        if (specialtyBoxesInputEl) specialtyBoxesInputEl.value = 0;
+        if (patchPalsBoxesInputEl) patchPalsBoxesInputEl.value = 0;
+        if (cashGivenInputEl) cashGivenInputEl.value = '';
+        updateOrderCalculator();
+      });
+    }
+
+    // =========================================================================
+    // 6. KICKOFF COUNTDOWN TIMER (Tue, Dec 15, 2026 at 5:30 PM CST)
+    // =========================================================================
+    function updateCountdown() {
+      const target = new Date('2026-12-15T17:30:00-06:00').getTime();
+      const now = Date.now();
+      const diff = target - now;
+      const timerEl = document.getElementById('countdown-timer');
+      if (!timerEl) return;
+
+      if (diff <= 0) {
+        timerEl.textContent = 'Cookie Season is LIVE! 🎉';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      timerEl.textContent = `${days}d ${hours}h ${mins}m until kickoff`;
+    }
+
+    // Initial Setup
+    updateProgressBars();
+    renderCookies();
+    updateOrderCalculator();
+    updateCountdown();
+    setInterval(updateCountdown, 60000);
+  </script>
+</body>
+</html>
