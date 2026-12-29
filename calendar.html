@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendar &amp; Agendas • Troop 2940</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            trefoil: '#006643',
+            trefoilDark: '#004D32',
+            mint: '#00B451',
+            cream: '#FAF9F6',
+            gsGold: '#F5A623',
+            berry: '#B8296B',
+            berryLight: '#FDF2F7'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    section[id] {
+      scroll-margin-top: 84px;
+    }
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #printable-health-sheet,
+      #printable-health-sheet * {
+        visibility: visible;
+      }
+      #printable-health-sheet {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #ffffff;
+        color: #000000;
+        padding: 16px;
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-cream text-slate-800 font-sans antialiased selection:bg-mint/20 selection:text-trefoil">
+
+  <!-- STICKY TOP NAVIGATION BAR -->
+  <header class="bg-trefoil text-white shadow-md sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-cream shadow-xs flex items-center justify-center border-2 border-gsGold/80 shrink-0">
+          <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 45C6 41 5 33 11 30C15 35 16 41 12 45Z" fill="#00B451"/>
+            <path d="M52 45C58 41 59 33 53 30C49 35 48 41 52 45Z" fill="#00B451"/>
+            <path d="M20 50C25 46 39 46 44 50C38 54 26 54 20 50Z" fill="#008B4D"/>
+            <g transform="translate(21, 32)">
+              <ellipse cx="0" cy="-9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="0" cy="9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="-9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="-6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(-45 -6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(-45 6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(45 6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="-6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(45 -6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <circle cx="0" cy="0" r="4.8" fill="#F5A623" stroke="#B45309" stroke-width="1.2"/>
+            </g>
+            <g transform="translate(43, 33)">
+              <path d="M-7.5 -2C-7.5 6 -3.5 11.5 0 13.5C3.5 11.5 7.5 6 7.5 -2H-7.5Z" fill="#E09F3E" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M0 -11V-14.5C0 -15.5 1.5 -16 2.5 -15.5" stroke="#5C3414" stroke-width="2" stroke-linecap="round"/>
+              <path d="M-9 -2C-9 -7.5 -5 -11 0 -11C5 -11 9 -7.5 9 -2C5 -1 1 -1 0 -1C-1 -1 -5 -1 -9 -2Z" fill="#8B4513" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M-5 -9.5L1 -2M-1 -10.5L5 -2.5M-7.5 -6L-3 -1.5M5 -9.5L-1 -2M1 -10.5L-5 -2.5M7.5 -6L3 -1.5" stroke="#5C3414" stroke-width="1" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-mint bg-white/10 px-2 py-0.5 rounded-full">
+            Granbery Community • Daisies + Brownies • GSMIDTN
+          </span>
+          <h1 class="font-display text-base sm:text-xl font-extrabold leading-tight tracking-tight group-hover:text-mint transition">
+            Troop 2940 Parent Hub
+          </h1>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Page Navigation" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar">
+        <a href="index.html" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/15 hover:bg-white/25 text-white whitespace-nowrap transition">Home</a>
+        <a href="cookies.html" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-mint hover:bg-emerald-500 text-white shadow-sm whitespace-nowrap transition">Cookie Central</a>
+        <a href="forms.html" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/15 hover:bg-white/25 text-white whitespace-nowrap transition">Forms &amp; Dues</a>
+        <a href="calendar.html" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-white text-trefoil shadow-sm whitespace-nowrap transition">Calendar &amp; Agendas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8 sm:space-y-10">
+<section id="agenda-volunteers" aria-labelledby="agenda-heading" class="rounded-3xl bg-white border border-slate-200/90 shadow-sm p-5 sm:p-8 space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5 pb-5 border-b border-slate-100">
+        <div class="space-y-1 max-w-2xl">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-mint">
+            Tuesday, January 5, 2027 • 5:30–6:30 PM
+          </span>
+          <h2 id="agenda-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight">
+            January 5 Meeting Agenda &amp; Snack Volunteer Sign-Up
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            See what our Daisies and Brownies are earning at our next troop meeting on <strong>Tuesday, January 5</strong>—and sign up to bring a nut-free meeting snack!
+          </p>
+        </div>
+
+        <!-- Volunteer Sign-Up Action Card -->
+        <div class="rounded-2xl bg-berryLight/80 border-2 border-berry/25 p-4 sm:p-5 space-y-3 lg:w-96 shrink-0">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-berry">
+              Snack Volunteer Needed
+            </span>
+            <span class="text-[11px] font-bold text-berry bg-white px-2.5 py-0.5 rounded-full border border-berry/20">
+              SignUp.com Live
+            </span>
+          </div>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            We need a <strong>nut-free snack volunteer</strong> for our January 5 meeting! Claim the snack slot on our Troop 2940 SignUp.com schedule:
+          </p>
+
+          <a
+            id="volunteer-signup-btn"
+            href="https://signup.com/mobileweb/2.0/vspot.html?activitykey=03582398038#choose_event_page"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 bg-berry hover:bg-pink-800 text-white font-extrabold text-sm px-5 py-3 rounded-xl shadow-sm transition text-center"
+          >
+            <span>Sign Up to Bring Jan 5 Snack ↗</span>
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Upcoming Troop Agenda Card (Jan 5 Meeting) -->
+      <div>
+        <div class="rounded-2xl bg-mint/10 border-2 border-mint p-5 sm:p-6 flex flex-col justify-between space-y-3">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs sm:text-sm font-extrabold text-trefoil">Tue, Jan 5, 2027 • 5:30 – 6:30 PM</span>
+              <span class="text-[10px] font-extrabold uppercase bg-trefoil text-white px-2.5 py-0.5 rounded-full">Next Troop Meeting</span>
+            </div>
+            <h3 class="font-display text-base sm:text-lg font-extrabold text-slate-900 mt-2">Cookie Money Math, Budgeting &amp; Goal Decisions</h3>
+            <ul class="mt-2.5 space-y-1.5 text-xs sm:text-sm text-slate-700 list-disc pl-5">
+              <li>Welcome circle &amp; nut-free snack time</li>
+              <li><strong>Daisies:</strong> <em>Money Explorer</em> badge (recognizing coins/bills &amp; making smart money choices)</li>
+              <li><strong>Brownies:</strong> <em>Cookie Decision Maker</em> badge (comparing troop cookie goals &amp; budgeting proceeds)</li>
+              <li>Digital Cookie check-in &amp; upcoming booth season preview</li>
+            </ul>
+          </div>
+          <div class="text-xs font-semibold text-trefoil pt-3 border-t border-mint/30">
+            Volunteer need: 1 nut-free meeting snack volunteer (sign up above!)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="milestones-heading" class="rounded-3xl bg-white border border-slate-200 shadow-sm p-5 sm:p-8 space-y-5">
+      <div class="space-y-1">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-mint">2027 Season Snapshot</span>
+        <h2 id="milestones-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight">
+          Key Upcoming Troop Dates
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+        <div class="rounded-2xl bg-emerald-50/80 border border-emerald-200 p-4 space-y-1">
+          <div class="font-extrabold text-trefoil">Tue, Jan 5, 2027</div>
+          <div class="font-bold text-slate-900">Troop Meeting (5:30–6:30 PM)</div>
+          <p class="text-slate-600 text-xs">Money Explorer (Daisies) &amp; Cookie Decision Maker (Brownies).</p>
+        </div>
+        <div class="rounded-2xl bg-berryLight/80 border border-berry/20 p-4 space-y-1">
+          <div class="font-extrabold text-berry">Sun, Jan 24, 2027</div>
+          <div class="font-bold text-slate-900">Nashville Ballet Day</div>
+          <p class="text-slate-600 text-xs">11:30 AM–12:30 PM at The Martin Center ($10/girl).</p>
+        </div>
+        <div class="rounded-2xl bg-amber-50 border border-gsGold/40 p-4 space-y-1">
+          <div class="font-extrabold text-amber-900">Week of Jan 25, 2027</div>
+          <div class="font-bold text-slate-900">Order Card Photos Due</div>
+          <p class="text-slate-600 text-xs">Submit paper cookie order card photos before initial order entry.</p>
+        </div>
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 space-y-1">
+          <div class="font-extrabold text-trefoil">Feb 5–6 &amp; Feb 7–Mar 8</div>
+          <div class="font-bold text-slate-900">Count N’ Go &amp; Booths</div>
+          <p class="text-slate-600 text-xs">Cookie pickup Feb 5–6; weekend troop booths Feb 7–Mar 8.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-6 px-4 text-center text-xs text-slate-500 mt-10">
+    <div class="flex items-center justify-center gap-2 mb-1.5">
+      <p class="font-semibold text-slate-700">
+        Troop 2940 • Granbery Community (Daisies + Brownies) • GSMIDTN Service Unit 50
+      </p>
+    </div>
+    <p class="mt-1">
+      Co-Leaders: Laurie Klein &amp; Ashley Ozier • 2026–2027 Troop Year
+    </p>
+  </footer>
+
+</body>
+</html>
