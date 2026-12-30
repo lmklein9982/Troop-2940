@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Troop 2940 Parent Hub &amp; 2027 Cookie Central</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            trefoil: '#006643',
+            trefoilDark: '#004D32',
+            mint: '#00B451',
+            cream: '#FAF9F6',
+            gsGold: '#F5A623',
+            berry: '#B8296B',
+            berryLight: '#FDF2F7'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    section[id] {
+      scroll-margin-top: 84px;
+    }
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #printable-health-sheet,
+      #printable-health-sheet * {
+        visibility: visible;
+      }
+      #printable-health-sheet {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #ffffff;
+        color: #000000;
+        padding: 16px;
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-cream text-slate-800 font-sans antialiased selection:bg-mint/20 selection:text-trefoil">
+
+  <!-- STICKY TOP NAVIGATION BAR -->
+  <header class="bg-trefoil text-white shadow-md sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-cream shadow-xs flex items-center justify-center border-2 border-gsGold/80 shrink-0">
+          <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 45C6 41 5 33 11 30C15 35 16 41 12 45Z" fill="#00B451"/>
+            <path d="M52 45C58 41 59 33 53 30C49 35 48 41 52 45Z" fill="#00B451"/>
+            <path d="M20 50C25 46 39 46 44 50C38 54 26 54 20 50Z" fill="#008B4D"/>
+            <g transform="translate(21, 32)">
+              <ellipse cx="0" cy="-9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="0" cy="9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="-9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="-6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(-45 -6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(-45 6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(45 6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <ellipse cx="-6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(45 -6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+              <circle cx="0" cy="0" r="4.8" fill="#F5A623" stroke="#B45309" stroke-width="1.2"/>
+            </g>
+            <g transform="translate(43, 33)">
+              <path d="M-7.5 -2C-7.5 6 -3.5 11.5 0 13.5C3.5 11.5 7.5 6 7.5 -2H-7.5Z" fill="#E09F3E" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M0 -11V-14.5C0 -15.5 1.5 -16 2.5 -15.5" stroke="#5C3414" stroke-width="2" stroke-linecap="round"/>
+              <path d="M-9 -2C-9 -7.5 -5 -11 0 -11C5 -11 9 -7.5 9 -2C5 -1 1 -1 0 -1C-1 -1 -5 -1 -9 -2Z" fill="#8B4513" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M-5 -9.5L1 -2M-1 -10.5L5 -2.5M-7.5 -6L-3 -1.5M5 -9.5L-1 -2M1 -10.5L-5 -2.5M7.5 -6L3 -1.5" stroke="#5C3414" stroke-width="1" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-mint bg-white/10 px-2 py-0.5 rounded-full">
+            Granbery Community • Daisies + Brownies • GSMIDTN
+          </span>
+          <h1 class="font-display text-base sm:text-xl font-extrabold leading-tight tracking-tight group-hover:text-mint transition">
+            Troop 2940 Parent Hub
+          </h1>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Page Navigation" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar">
+        <a href="index.html" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-white text-trefoil shadow-sm whitespace-nowrap transition">Home</a>
+        <a href="cookies.html" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-mint hover:bg-emerald-500 text-white shadow-sm whitespace-nowrap transition">Cookie Central</a>
+        <a href="forms.html" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/15 hover:bg-white/25 text-white whitespace-nowrap transition">Forms &amp; Dues</a>
+        <a href="calendar.html" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-berry hover:bg-pink-800 text-white shadow-sm whitespace-nowrap transition">Calendar &amp; Agendas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8 sm:space-y-10">
+    <section aria-labelledby="hub-heading">
+      <!-- Welcome / Troop Overview Banner -->
+      <div class="rounded-3xl bg-white border border-slate-200/90 shadow-sm p-5 sm:p-7 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+        <div class="flex items-start gap-4 max-w-2xl">
+          <div class="hidden sm:flex w-16 h-16 rounded-3xl bg-cream border-2 border-trefoil/20 items-center justify-center shrink-0 shadow-xs">
+            <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 45C6 41 5 33 11 30C15 35 16 41 12 45Z" fill="#00B451"/>
+              <path d="M52 45C58 41 59 33 53 30C49 35 48 41 52 45Z" fill="#00B451"/>
+              <path d="M20 50C25 46 39 46 44 50C38 54 26 54 20 50Z" fill="#008B4D"/>
+              <g transform="translate(21, 32)">
+                <ellipse cx="0" cy="-9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="0" cy="9" rx="3.2" ry="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="-9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="9" cy="0" rx="6" ry="3.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="-6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(-45 -6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(-45 6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="6.4" cy="-6.4" rx="3.2" ry="6" transform="rotate(45 6.4 -6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <ellipse cx="-6.4" cy="6.4" rx="3.2" ry="6" transform="rotate(45 -6.4 6.4)" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+                <circle cx="0" cy="0" r="4.8" fill="#F5A623" stroke="#B45309" stroke-width="1.2"/>
+              </g>
+              <g transform="translate(43, 33)">
+                <path d="M-7.5 -2C-7.5 6 -3.5 11.5 0 13.5C3.5 11.5 7.5 6 7.5 -2H-7.5Z" fill="#E09F3E" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M0 -11V-14.5C0 -15.5 1.5 -16 2.5 -15.5" stroke="#5C3414" stroke-width="2" stroke-linecap="round"/>
+                <path d="M-9 -2C-9 -7.5 -5 -11 0 -11C5 -11 9 -7.5 9 -2C5 -1 1 -1 0 -1C-1 -1 -5 -1 -9 -2Z" fill="#8B4513" stroke="#5C3414" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M-5 -9.5L1 -2M-1 -10.5L5 -2.5M-7.5 -6L-3 -1.5M5 -9.5L-1 -2M1 -10.5L-5 -2.5M7.5 -6L3 -1.5" stroke="#5C3414" stroke-width="1" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-trefoil bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+              <span>Granbery Community • Daisies + Brownies</span>
+            </div>
+            <h2 id="hub-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight">
+              Welcome to Troop 2940!
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Your single home base for annual Troop 2940 paperwork, dues, private family status checks, meeting agendas, volunteer sign-ups, and 2027 Cookie Season.
+            </p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-cream border border-slate-200 px-4 py-3.5 text-xs sm:text-sm space-y-1 shrink-0">
+          <div class="font-extrabold text-trefoil">Troop 2940 Leadership</div>
+          <div class="text-slate-700">Co-Leaders: <strong>Laurie Klein</strong> &amp; <strong>Ashley Ozier</strong> • Volunteer: <strong>Phoebe Owen</strong></div>
+          <div class="text-slate-500">11 Girl Scouts (7 Daisies, 4 Brownies) • Service Unit 50</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ballet-day" aria-labelledby="ballet-heading" class="rounded-3xl bg-white border-2 border-berry/25 shadow-lg overflow-hidden">
+      <div class="bg-gradient-to-r from-berry via-pink-700 to-trefoil px-5 sm:px-8 py-6 text-white flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+        <div class="space-y-2.5 max-w-2xl">
+          <div class="inline-flex items-center gap-2 bg-gsGold text-slate-950 font-extrabold text-xs uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+            <span>Open to All 11 Troop 2940 Girls • Session 2 (11:30 AM)</span>
+          </div>
+          <h2 id="ballet-heading" class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight">
+            Girl Scout Day at Nashville Ballet
+          </h2>
+          <p class="text-pink-50 text-sm sm:text-base leading-relaxed">
+            Join us for an Intro to Ballet class, a behind-the-scenes look at costumes and professional rehearsal studios, and a special <strong>Nashville Ballet fun patch</strong>!
+          </p>
+          <div class="rounded-xl bg-amber-300/20 border border-amber-200/60 px-3.5 py-2 text-xs sm:text-sm text-amber-50 font-semibold">
+            ⚠️ <strong>Session Notice:</strong> The first session is <strong>sold out</strong>. All families should register for the <strong>second 11:30 AM session (11:30 AM – 12:30 PM)</strong>.
+          </div>
+          <div class="flex flex-wrap gap-x-5 gap-y-1.5 text-xs sm:text-sm font-semibold text-white pt-1">
+            <span>📅 <strong>Sun, Jan 24, 2027</strong> • 11:30 AM – 12:30 PM (Session 2)</span>
+            <span>📍 The Martin Center (3630 Redmon St, Nashville, TN 37209)</span>
+            <span>💵 <strong>$10 per Girl Scout</strong> (sign up &amp; pay individually)</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5 pt-2">
+            <a
+              href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Troop+2940%3A+Girl+Scout+Day+at+Nashville+Ballet&dates=20270124T173000Z%2F20270124T183000Z&details=Session+2+%28first+session+sold+out%29.+Intro+to+Ballet+class%2C+behind-the-scenes+tour+of+costumes%2Frehearsal+studios%2C+and+Nashville+Ballet+fun+patch.+%2410%2FGirl+Scout.+Register+at+https%3A%2F%2Fwww.cognitoforms.com%2FNashvilleBallet30%2FGirlScoutDay2027&location=The+Martin+Center%2C+3630+Redmon+St%2C+Nashville%2C+TN+37209"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 border border-white/30 text-white font-extrabold text-xs px-3.5 py-2 rounded-xl transition"
+            >
+              <span>+ Google Calendar ↗</span>
+            </a>
+            <button
+              type="button"
+              id="ballet-ics-btn"
+              class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 border border-white/30 text-white font-extrabold text-xs px-3.5 py-2 rounded-xl transition"
+            >
+              <span>+ Apple / Phone Calendar (.ics)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-white/15 border border-white/25 px-4 py-4 text-xs sm:text-sm text-pink-50 space-y-3 shrink-0 lg:w-80">
+          <div class="space-y-1.5">
+            <div class="font-extrabold text-gsGold">Registration Open • All 11 Girls</div>
+            <p id="ballet-callout-copy" class="leading-snug">
+              A big <strong>thank you</strong> to <strong>Jordan</strong>, <strong>Mary</strong>, and <strong>Sara</strong> for volunteering! Registration is now open for <strong>all 11 girls</strong> in <strong>Session 2 (11:30 AM)</strong>.
+            </p>
+            <p class="leading-snug text-white/95">
+              <strong>Next step:</strong> Sign up individually via Cognito Forms, then reply on GroupMe once complete.
+            </p>
+          </div>
+          <a
+            href="https://www.cognitoforms.com/NashvilleBallet30/GirlScoutDay2027"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 bg-gsGold hover:bg-amber-400 text-slate-950 font-extrabold text-sm px-4 py-3 rounded-xl shadow-md transition text-center"
+          >
+            <span>Register for 11:30 AM Session 2 ↗</span>
+          </a>
+          <a
+            href="https://groupme.com/contact/22240067/Goobr8QY"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-1.5 bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold text-xs px-3 py-2 rounded-xl transition text-center"
+          >
+            <span>Confirm on GroupMe After Sign-Up ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Know Before You Go: Clothing & Event Details -->
+      <div class="px-5 sm:px-8 py-3.5 bg-berryLight/50 border-t border-berry/15 text-xs sm:text-sm text-slate-700">
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+          <div><span class="font-extrabold text-berry">What to Wear:</span> Comfortable athletic clothes, leggings, or dancewear that let her move easily (no jeans or bulky skirts).</div>
+          <div><span class="font-extrabold text-berry">Shoes:</span> Ballet slippers or clean athletic sneakers / socks for the Intro to Ballet class.</div>
+          <div><span class="font-extrabold text-berry">What to Bring:</span> Labeled water bottle • Please arrive <strong>10–15 min early</strong> for check-in at The Martin Center.</div>
+        </div>
+      </div>
+
+      <!-- Visual Spot Meter & Confirmed First-Name Chips -->
+      <div class="px-5 sm:px-8 py-4 bg-cream/70 border-t border-berry/15 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1.5 flex-1 max-w-md">
+          <div class="flex items-center justify-between text-xs font-extrabold">
+            <span class="text-slate-800">Session 2 Troop Capacity</span>
+            <span id="ballet-spot-label" class="text-berry">Open for all 11 girls</span>
+          </div>
+          <div id="ballet-spot-aria" class="w-full h-3 rounded-full bg-slate-200 overflow-hidden" role="progressbar" aria-valuenow="11" aria-valuemin="0" aria-valuemax="11" aria-label="Open for all 11 Troop 2940 girls">
+            <div id="ballet-spot-bar" class="bg-berry h-full rounded-full transition-all duration-300" style="width: 100%;"></div>
+          </div>
+          <div class="text-[11px] text-slate-500">
+            A big thank you to Jordan, Mary, and Sara for volunteering to make this outing possible for our whole troop!
+          </div>
+        </div>
+
+        <div class="space-y-1.5">
+          <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">
+            Previously Holding Spots + Open to All 11
+          </div>
+          <div id="ballet-chips" class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-full bg-white border border-berry/25 text-xs font-bold text-slate-800 shadow-xs">Margot K.</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-berry/25 text-xs font-bold text-slate-800 shadow-xs">Sawyer O.</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-berry/25 text-xs font-bold text-slate-800 shadow-xs">Gabbie H.</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-berry/25 text-xs font-bold text-slate-800 shadow-xs">Anna L.</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-berry/25 text-xs font-bold text-slate-800 shadow-xs">Emery D.</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-berry/25 text-xs font-bold text-slate-800 shadow-xs">Cora C.</span>
+            <span class="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-300 text-xs font-extrabold text-amber-900">+5 More Scouts Eligible</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="family-status" aria-labelledby="status-heading" class="rounded-3xl bg-white border-2 border-trefoil/15 shadow-lg p-5 sm:p-8 space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div class="space-y-1 max-w-2xl">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-mint">
+            Privacy-Safe Paperwork &amp; Dues Tracker
+          </span>
+          <h2 id="status-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-trefoil tracking-tight">
+            Troop Progress &amp; Private Family Status Checker
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            View overall Troop 2940 completion below, or enter your private <strong>4-digit Family PIN</strong> (the last 4 digits of your primary caregiver’s cell phone number) to check only your Girl Scout’s active items.
+          </p>
+        </div>
+
+        <div class="text-xs text-slate-500 bg-cream border border-slate-200 rounded-2xl px-3.5 py-2.5 shrink-0">
+          🔒 <strong>Privacy Protected:</strong> No full names, phone numbers, emails, or balances are displayed.
+        </div>
+      </div>
+
+      <!-- Overall Troop Progress Bars -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="rounded-2xl bg-cream border border-slate-200 p-4 space-y-2">
+          <div class="flex items-center justify-between text-xs sm:text-sm">
+            <span class="font-bold text-slate-800">Troop Dues ($45)</span>
+            <span id="prog-dues-label" class="font-extrabold text-trefoil">10 of 11 <span class="font-normal text-slate-500">paid</span></span>
+          </div>
+          <div id="prog-dues-aria" class="w-full h-3 rounded-full bg-slate-200 overflow-hidden flex" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="11" aria-label="10 of 11 Troop Dues Paid">
+            <div id="prog-dues-bar" class="bg-trefoil h-full rounded-full transition-all duration-300" style="width: 90.9%;"></div>
+          </div>
+          <p id="prog-dues-sub" class="text-[11px] text-slate-500">91% complete • 1 remaining</p>
+        </div>
+
+        <div class="rounded-2xl bg-cream border border-slate-200 p-4 space-y-2">
+          <div class="flex items-center justify-between text-xs sm:text-sm">
+            <span class="font-bold text-slate-800">Activity &amp; Health Form</span>
+            <span id="prog-perm-label" class="font-extrabold text-trefoil">8 of 11 <span class="font-normal text-slate-500">on file</span></span>
+          </div>
+          <div id="prog-perm-aria" class="w-full h-3 rounded-full bg-slate-200 overflow-hidden" role="progressbar" aria-valuenow="8" aria-valuemin="0" aria-valuemax="11" aria-label="8 of 11 Activity and Health Forms on file">
+            <div id="prog-perm-bar" class="bg-mint h-full rounded-full transition-all duration-300" style="width: 72.7%;"></div>
+          </div>
+          <p id="prog-perm-sub" class="text-[11px] text-slate-500">73% on file • Required for outings &amp; cookie booths</p>
+        </div>
+      </div>
+
+      <!-- Interactive "Check My Family Status" Card -->
+      <div class="rounded-3xl bg-gradient-to-br from-emerald-50/90 via-cream to-white border-2 border-trefoil/20 p-5 sm:p-7">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-5 space-y-3.5">
+            <div>
+              <h3 class="font-display text-lg sm:text-xl font-extrabold text-trefoil">
+                Check My Family Status
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                Enter the <strong>last 4 digits</strong> of your primary caregiver’s mobile number:
+              </p>
+            </div>
+
+            <form id="pin-lookup-form" class="flex items-stretch gap-2.5" novalidate>
+              <label for="pinInput" class="sr-only">Enter last 4 digits of your mobile number</label>
+              <input
+                id="pinInput"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="4"
+                placeholder="Last 4 digits"
+                autocomplete="off"
+                class="w-36 sm:w-40 px-4 py-3 rounded-2xl bg-white border-2 border-slate-300 focus:border-trefoil focus:outline-none font-display text-lg font-extrabold tracking-widest text-center text-slate-900 shadow-xs"
+              />
+              <button
+                id="checkPinBtn"
+                type="submit"
+                class="flex-1 sm:flex-initial px-6 py-3 rounded-2xl bg-trefoil hover:bg-trefoilDark text-white font-extrabold text-sm shadow-sm transition active:scale-95"
+              >
+                Check My Status
+              </button>
+            </form>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div id="pin-placeholder" class="rounded-2xl bg-white/80 border border-dashed border-slate-300 p-6 text-center space-y-1.5">
+              <div class="text-sm font-bold text-slate-700">Your Active Family Action Items Will Appear Here</div>
+              <p class="text-xs text-slate-500 max-w-md mx-auto">
+                Enter the last 4 digits of your primary caregiver’s mobile number on the left to view your current status for <strong>Troop Dues ($45)</strong> and <strong>Activity Permission &amp; Health History Form</strong>.
+              </p>
+            </div>
+
+            <div id="pin-error" class="hidden rounded-2xl bg-amber-50 border border-amber-300 p-5 text-sm text-amber-950 space-y-1">
+              <div class="font-extrabold">PIN Not Recognized</div>
+              <p class="text-xs sm:text-sm text-amber-900">
+                Please enter a 4-digit PIN matching the last 4 digits of your primary caregiver’s mobile number on our troop roster (or message Laurie &amp; Ashley in GroupMe if your number recently changed).
+              </p>
+            </div>
+
+            <div id="pinResult" class="hidden rounded-2xl bg-white border-2 border-trefoil/30 shadow-md p-5 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                <div>
+                  <span id="result-level-badge" class="text-[11px] font-extrabold uppercase tracking-wider text-mint">Active Action Items • Troop 2940</span>
+                  <h4 id="result-scout-name" class="font-display text-xl font-extrabold text-slate-900">
+                    Girl Scout: June N.
+                  </h4>
+                </div>
+                <button type="button" id="clear-pin-btn" class="text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 transition">
+                  Hide / Clear
+                </button>
+              </div>
+
+              <div class="space-y-2.5">
+                <div class="rounded-xl bg-cream border border-slate-200/80 p-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-900">1. Troop Dues ($45)</div>
+                    <div id="result-dues-note" class="text-xs text-slate-500 mt-0.5">Annual 2026–2027 troop activity &amp; badge fund</div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span id="result-dues-badge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil">
+                      Paid
+                    </span>
+                    <a
+                      id="result-dues-cta"
+                      href="https://troop-2940-26-27-dues.cheddarup.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="hidden text-xs font-extrabold px-3 py-1.5 rounded-xl bg-trefoil hover:bg-trefoilDark text-white transition"
+                    >
+                      Pay via Cheddar Up
+                    </a>
+                  </div>
+                </div>
+
+                <div class="rounded-xl bg-cream border border-slate-200/80 p-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div class="max-w-md">
+                    <div class="text-xs sm:text-sm font-bold text-slate-900">2. Activity Permission &amp; Health History Form</div>
+                    <div id="result-perm-note" class="text-xs text-slate-500 mt-0.5">Required for meetings, outings &amp; cookie booths</div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span id="result-perm-badge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil">
+                      On File
+                    </span>
+                    <a
+                      id="result-perm-pdf-cta"
+                      href="./GSMIDTN_Health-History-Form.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="hidden text-xs font-extrabold px-3 py-1.5 rounded-xl bg-trefoil hover:bg-trefoilDark text-white transition"
+                    >
+                      Open PDF ↗
+                    </a>
+                    <a
+                      id="result-perm-email-cta"
+                      href="mailto:girlscouts2940@gmail.com?subject=Troop%202940%20Health%20History%20%26%20Permission%20Form"
+                      class="hidden text-xs font-extrabold px-3 py-1.5 rounded-xl bg-white hover:bg-emerald-50 border border-trefoil/30 text-trefoil transition"
+                    >
+                      Email Form
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK LINKS TO SECONDARY PAGES -->
+    <section aria-label="Explore Troop Hub Pages" class="space-y-4">
+      <h2 class="font-display text-xl sm:text-2xl font-extrabold text-trefoil tracking-tight">
+        Explore Troop 2940 Pages
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a href="cookies.html" class="group rounded-3xl bg-white border-2 border-mint/40 hover:border-mint shadow-sm hover:shadow-md p-5 flex flex-col justify-between gap-3 transition">
+          <div class="space-y-1.5">
+            <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-mint/15 text-trefoil px-2.5 py-0.5 rounded-full">2027 Season</span>
+            <h3 class="font-display text-lg font-extrabold text-slate-900 group-hover:text-trefoil">Cookie Central →</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Digital Cookie setup, paper order cards, Gift of Caring, flavor lineup, and proceeds calculator.</p>
+          </div>
+          <span class="text-xs font-extrabold text-trefoil">Open Cookie Central</span>
+        </a>
+
+        <a href="forms.html" class="group rounded-3xl bg-white border-2 border-slate-200 hover:border-trefoil shadow-sm hover:shadow-md p-5 flex flex-col justify-between gap-3 transition">
+          <div class="space-y-1.5">
+            <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-emerald-50 text-trefoil px-2.5 py-0.5 rounded-full">Paperwork &amp; Dues</span>
+            <h3 class="font-display text-lg font-extrabold text-slate-900 group-hover:text-trefoil">Forms &amp; Dues →</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Health History PDF, Cheddar Up troop dues ($45), and 3-step volunteer clearance guide.</p>
+          </div>
+          <span class="text-xs font-extrabold text-trefoil">Open Forms &amp; Dues</span>
+        </a>
+
+        <a href="calendar.html" class="group rounded-3xl bg-white border-2 border-berry/25 hover:border-berry shadow-sm hover:shadow-md p-5 flex flex-col justify-between gap-3 transition">
+          <div class="space-y-1.5">
+            <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-berryLight text-berry px-2.5 py-0.5 rounded-full">Schedule</span>
+            <h3 class="font-display text-lg font-extrabold text-slate-900 group-hover:text-berry">Calendar &amp; Agendas →</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Upcoming Jan 5 meeting agenda, cookie season timeline, and snack volunteer sign-ups.</p>
+          </div>
+          <span class="text-xs font-extrabold text-berry">Open Calendar &amp; Agendas</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-6 px-4 text-center text-xs text-slate-500 mt-10">
+    <div class="flex items-center justify-center gap-2 mb-1.5">
+      <p class="font-semibold text-slate-700">
+        Troop 2940 • Granbery Community (Daisies + Brownies) • GSMIDTN Service Unit 50
+      </p>
+    </div>
+    <p class="mt-1">
+      Co-Leaders: Laurie Klein &amp; Ashley Ozier • 2026–2027 Troop Year
+    </p>
+  </footer>
+
+  <script>
+    const FAMILY_STATUS_BY_PIN = {
+      '9560': { scoutDisplay: 'Anna L.', level: 'Daisy', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'on_file', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '2080': { scoutDisplay: 'Cora C.', level: 'Daisy', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'on_file', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '5215': { scoutDisplay: 'Ela S.', level: 'Brownie', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'needed', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '2381': { scoutDisplay: 'Ella M.', level: 'Brownie', troopDues: 'needed', duesNote: 'Annual 2026–2027 troop activity & badge fund ($45)', permissionForm: 'needed', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '8464': { scoutDisplay: 'Emerson "Emme" H.', level: 'Daisy', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'on_file', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '3482': { scoutDisplay: 'Emery D.', level: 'Daisy', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'on_file', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '8909': { scoutDisplay: 'Gabrielle "Gabbie" H.', level: 'Daisy', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'on_file', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '9243': { scoutDisplay: 'June N.', level: 'Daisy', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'on_file', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '3488': { scoutDisplay: 'Margot K.', level: 'Brownie', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'on_file', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '4776': { scoutDisplay: 'Oakley S.', level: 'Brownie', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'on_file', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' },
+      '0691': { scoutDisplay: 'Sawyer O.', level: 'Daisy', troopDues: 'paid', duesNote: 'Paid in full ($45)', permissionForm: 'needed', cookieCaregiver: 'submitted', cookieNote: 'Submitted for 2027 Cookie Season' }
+    };
+
+    function updateProgressBars() {
+      const records = Object.values(FAMILY_STATUS_BY_PIN);
+      const total = records.length || 11;
+      const duesPaid = records.filter((r) => r.troopDues === 'paid').length;
+      const permOnFile = records.filter((r) => r.permissionForm === 'on_file').length;
+
+      const duesPct = Math.round((duesPaid / total) * 100);
+      const permPct = Math.round((permOnFile / total) * 100);
+
+      const duesLabel = document.getElementById('prog-dues-label');
+      const duesBar = document.getElementById('prog-dues-bar');
+      const duesSub = document.getElementById('prog-dues-sub');
+      const duesAria = document.getElementById('prog-dues-aria');
+      if (duesLabel) duesLabel.innerHTML = `${duesPaid} of ${total} <span class="font-normal text-slate-500">paid</span>`;
+      if (duesBar) duesBar.style.width = `${(duesPaid / total) * 100}%`;
+      if (duesSub) duesSub.textContent = `${duesPct}% complete • ${total - duesPaid} remaining`;
+      if (duesAria) duesAria.setAttribute('aria-valuenow', String(duesPaid));
+
+      const permLabel = document.getElementById('prog-perm-label');
+      const permBar = document.getElementById('prog-perm-bar');
+      const permSub = document.getElementById('prog-perm-sub');
+      const permAria = document.getElementById('prog-perm-aria');
+      if (permLabel) permLabel.innerHTML = `${permOnFile} of ${total} <span class="font-normal text-slate-500">on file</span>`;
+      if (permBar) permBar.style.width = `${(permOnFile / total) * 100}%`;
+      if (permSub) permSub.textContent = `${permPct}% on file • Required for outings & cookie booths`;
+      if (permAria) permAria.setAttribute('aria-valuenow', String(permOnFile));
+    }
+
+    const pinForm = document.getElementById('pin-lookup-form');
+    const pinInput = document.getElementById('pinInput');
+    const pinPlaceholder = document.getElementById('pin-placeholder');
+    const pinError = document.getElementById('pin-error');
+    const pinResult = document.getElementById('pinResult');
+    const clearPinBtn = document.getElementById('clear-pin-btn');
+
+    function lookupFamilyPin(rawPin) {
+      const cleaned = (rawPin || '').replace(/\D/g, '').slice(0, 4);
+      if (pinInput) pinInput.value = cleaned;
+
+      if (pinPlaceholder) pinPlaceholder.classList.add('hidden');
+      if (pinError) pinError.classList.add('hidden');
+      if (pinResult) pinResult.classList.add('hidden');
+
+      const record = FAMILY_STATUS_BY_PIN[cleaned];
+      if (!record) {
+        if (pinError) pinError.classList.remove('hidden');
+        return;
+      }
+
+      const levelBadgeEl = document.getElementById('result-level-badge');
+      const scoutNameEl = document.getElementById('result-scout-name');
+      if (levelBadgeEl) levelBadgeEl.textContent = `${record.level} • Active Action Items • Troop 2940`;
+      if (scoutNameEl) scoutNameEl.textContent = `Girl Scout: ${record.scoutDisplay}`;
+
+      const duesBadge = document.getElementById('result-dues-badge');
+      const duesNote = document.getElementById('result-dues-note');
+      const duesCta = document.getElementById('result-dues-cta');
+      if (duesNote) duesNote.textContent = record.duesNote;
+      if (record.troopDues === 'paid') {
+        if (duesBadge) {
+          duesBadge.textContent = 'Paid in Full';
+          duesBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil';
+        }
+        if (duesCta) duesCta.classList.add('hidden');
+      } else {
+        if (duesBadge) {
+          duesBadge.textContent = 'Needed';
+          duesBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-rose-100 text-rose-800';
+        }
+        if (duesCta) duesCta.classList.remove('hidden');
+      }
+
+      const permBadge = document.getElementById('result-perm-badge');
+      const permNote = document.getElementById('result-perm-note');
+      const permPdfCta = document.getElementById('result-perm-pdf-cta');
+      const permEmailCta = document.getElementById('result-perm-email-cta');
+      if (record.permissionForm === 'on_file') {
+        if (permBadge) {
+          permBadge.textContent = 'On File';
+          permBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-trefoil';
+        }
+        if (permNote) permNote.textContent = 'Signed annual form on file with Troop 2940';
+        if (permPdfCta) permPdfCta.classList.add('hidden');
+        if (permEmailCta) permEmailCta.classList.add('hidden');
+      } else {
+        if (permBadge) {
+          permBadge.textContent = 'Missing';
+          permBadge.className = 'text-xs font-extrabold px-3 py-1 rounded-full bg-rose-100 text-rose-800';
+        }
+        if (permNote) permNote.textContent = 'Download PDF, sign & email to girlscouts2940@gmail.com';
+        if (permPdfCta) permPdfCta.classList.remove('hidden');
+        if (permEmailCta) {
+          permEmailCta.href = `mailto:girlscouts2940@gmail.com?subject=${encodeURIComponent('Troop 2940 Health History Form - ' + record.scoutDisplay)}`;
+          permEmailCta.classList.remove('hidden');
+        }
+      }
+
+      if (pinResult) pinResult.classList.remove('hidden');
+    }
+
+    if (pinForm) {
+      pinForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        lookupFamilyPin(pinInput ? pinInput.value : '');
+      });
+    }
+
+    if (clearPinBtn) {
+      clearPinBtn.addEventListener('click', () => {
+        if (pinInput) pinInput.value = '';
+        if (pinResult) pinResult.classList.add('hidden');
+        if (pinError) pinError.classList.add('hidden');
+        if (pinPlaceholder) pinPlaceholder.classList.remove('hidden');
+      });
+    }
+
+    const balletIcsBtn = document.getElementById('ballet-ics-btn');
+    if (balletIcsBtn) {
+      balletIcsBtn.addEventListener('click', () => {
+        const icsContent = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Troop 2940//Nashville Ballet Day//EN',
+          'BEGIN:VEVENT',
+          'UID:troop2940-ballet-day-2027@girlscouts2940',
+          'DTSTAMP:20261230T140000Z',
+          'DTSTART:20270124T173000Z',
+          'DTEND:20270124T183000Z',
+          'SUMMARY:Troop 2940: Girl Scout Day at Nashville Ballet (Session 2)',
+          'DESCRIPTION:Second 11:30 AM session (first session sold out). $10/Girl Scout. Register at https://www.cognitoforms.com/NashvilleBallet30/GirlScoutDay2027',
+          'LOCATION:The Martin Center, 3630 Redmon St, Nashville, TN 37209',
+          'BEGIN:VALARM',
+          'TRIGGER:-P1D',
+          'ACTION:DISPLAY',
+          'DESCRIPTION:Reminder: Girl Scout Day at Nashville Ballet tomorrow at 11:30 AM!',
+          'END:VALARM',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'troop-2940-nashville-ballet-day.ics';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+    }
+
+    const ROSTER_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTy360fWD3NXfwLrkjg_NDgbOb7AX0SZTZn_cyu5HKjI0zFmSFr74v2Ird5lq3GuWogDZqNZYdPQ154/pub?gid=526325562&single=true&output=csv';
+    const BALLET_RATIO_CAPACITY = 11;
+
+    function parseSimpleCsv(csvText) {
+      const lines = csvText.split(/\r?\n/).filter((l) => l.trim().length > 0);
+      if (lines.length < 2) return [];
+      const splitLine = (line) => {
+        const out = [];
+        let cur = '';
+        let inQuotes = false;
+        for (let i = 0; i < line.length; i++) {
+          const ch = line[i];
+          if (ch === '"') {
+            if (inQuotes && line[i + 1] === '"') { cur += '"'; i++; }
+            else { inQuotes = !inQuotes; }
+          } else if (ch === ',' && !inQuotes) {
+            out.push(cur.trim());
+            cur = '';
+          } else {
+            cur += ch;
+          }
+        }
+        out.push(cur.trim());
+        return out;
+      };
+      const headers = splitLine(lines[0]).map((h) => h.toLowerCase().replace(/[^a-z0-9_]/g, ''));
+      return lines.slice(1).map((line) => {
+        const vals = splitLine(line);
+        const row = {};
+        headers.forEach((h, idx) => { row[h] = vals[idx] || ''; });
+        return row;
+      });
+    }
+
+    function applyBalletUiFromRows(rows) {
+      const confirmed = rows.filter((r) => /^(yes|confirmed|going|true|1)$/i.test(r.ballet_day || ''));
+      if (confirmed.length === 0) return;
+
+      const count = confirmed.length;
+      const cap = BALLET_RATIO_CAPACITY;
+      const spotsLeft = Math.max(0, cap - count);
+      const pct = Math.min(100, Math.round((count / cap) * 100));
+
+      const labelEl = document.getElementById('ballet-spot-label');
+      const barEl = document.getElementById('ballet-spot-bar');
+      const ariaEl = document.getElementById('ballet-spot-aria');
+      const chipsEl = document.getElementById('ballet-chips');
+
+      if (labelEl) {
+        labelEl.textContent = `Open for all ${cap} girls (${count} previously holding)`;
+      }
+      if (barEl) barEl.style.width = `${pct}%`;
+      if (ariaEl) {
+        ariaEl.setAttribute('aria-valuenow', String(count));
+        ariaEl.setAttribute('aria-valuemax', String(cap));
+      }
+      if (chipsEl) {
+        const chipHtml = confirmed.map((r) => {
+          const label = (r.display_name || 'Scout').replace(/</g, '&lt;');
+          return `<span class="px-2.5 py-1 rounded-full bg-white border border-berry/25 text-xs font-bold text-slate-800 shadow-xs">${label}</span>`;
+        });
+        if (spotsLeft > 0) {
+          chipHtml.push(`<span class="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-300 text-xs font-extrabold text-amber-900">+${spotsLeft} More Scouts Eligible</span>`);
+        }
+        chipsEl.innerHTML = chipHtml.join('');
+      }
+    }
+
+    async function syncFromGoogleSheet() {
+      if (!ROSTER_SHEET_CSV_URL) return;
+      try {
+        const res = await fetch(ROSTER_SHEET_CSV_URL, { cache: 'no-store' });
+        if (!res.ok) return;
+        const csvText = await res.text();
+        const rows = parseSimpleCsv(csvText);
+        if (!rows.length) return;
+
+        const nextMap = {};
+        rows.forEach((r) => {
+          const pin = (r.pin || '').replace(/\D/g, '').slice(0, 4);
+          if (pin.length !== 4) return;
+          const duesPaid = /^(paid|complete|yes|true)$/i.test(r.troop_dues || '');
+          const permOnFile = /^(on_file|complete|yes|true)$/i.test(r.permission_form || '');
+          const cookieSub = /^(submitted|complete|yes|true)$/i.test(r.cookie_caregiver || '');
+          nextMap[pin] = {
+            scoutDisplay: r.display_name || 'Girl Scout',
+            level: r.level || 'Daisy',
+            troopDues: duesPaid ? 'paid' : 'needed',
+            duesNote: duesPaid ? 'Paid in full ($45)' : 'Annual 2026–2027 troop activity & badge fund ($45)',
+            permissionForm: permOnFile ? 'on_file' : 'needed',
+            cookieCaregiver: cookieSub ? 'submitted' : 'pending',
+            cookieNote: cookieSub ? 'Submitted for 2027 Cookie Season' : 'Pending'
+          };
+        });
+
+        if (Object.keys(nextMap).length > 0) {
+          Object.keys(FAMILY_STATUS_BY_PIN).forEach((k) => delete FAMILY_STATUS_BY_PIN[k]);
+          Object.assign(FAMILY_STATUS_BY_PIN, nextMap);
+          updateProgressBars();
+        }
+        applyBalletUiFromRows(rows);
+      } catch (_err) {
+        // Keep built-in fallback data if offline or fetch fails
+      }
+    }
+
+    updateProgressBars();
+    syncFromGoogleSheet();
+  </script>
+</body>
+</html>
